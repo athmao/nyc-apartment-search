@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T20:27:00Z",
+ "updated_at": "2026-12-29T21:05:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -148,6 +148,13 @@
    "looked_at": 555,
    "added": 5,
    "note": "On-demand sweep of the 3 groups back to the Dec 26 21:17 UTC sweep (about 555 new posts loaded: lease take over 156, nycroom 165, NYC APARTMENTS FOR RENT 233), reaching the W 19th St Chelsea post and the Crown Heights $3,050 post seen then. Added 5: UWS W 85th 1BR, Chelsea W 27th studio, East Village E 12th 1BR, UWS W 72nd studio, W 63rd studio. Left out: over the cap (East Village 2BR $4,800, LES Ludlow 2BR $5,295, Prospect Heights Brooklyn Crossing 1BR about $4,700, UWS 93rd and Amsterdam 1BR $4,150, UWS 96th St 1BR $5,495, Tribeca studio sublet $4,500), fixed short sublets (West Village, Greenwich Village, Chelsea, LES, SoHo, Williamsburg, East Village, Downtown Brooklyn), plain broker rentals rather than takeovers (Chelsea 1BR $3,650, 13 W 82nd studio $3,800, Monitor St loft $3,595, Greenpoint rent-stabilized 2BR $3,395, Bed-Stuy Tompkins Ave 2BR $3,895, 201 E 12th studio $4,000), UWS 96th and Broadway studio $2,499 (above 90th St, no kitchen), a Brooklyn 2BR takeover near the J at $3,450 with no neighborhood, and a Bushwick Ave studio takeover at $2,400 (Feb to Jul) whose post link could not be found. The rest were rooms, people looking, ads and out-of-area posts. r/NYCapartments could not be read: Chrome is not allowed to open Reddit. Written to the GitHub repo, not the old Claude page."
+  },
+  {
+   "at": "2026-12-29T21:05:00Z",
+   "source": "StreetEasy",
+   "looked_at": 16,
+   "added": 13,
+   "note": "On-demand catch-up sweep for Dec 29 (the scheduled runs this morning and at noon could not push). Pages 1 and 2 of the saved search back to listings already in the feed. Skipped featured and sponsored cards, 64 W 108th St and 235 W 102nd St (above 90th St) and 570 Fulton St #13C (2025 glass tower). Up to 8 photos each; no gallery had a floor plan."
   }
  ],
  "items": [
@@ -11311,6 +11318,763 @@
     "Lease end not stated",
     "Posted Dec 20 and again Dec 26"
    ]
+  },
+  {
+   "id": "se-1000-fulton-st-5e",
+   "url": "https://streeteasy.com/building/1000-fulton-street-brooklyn/5e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1000 Fulton Street #5E",
+   "neighborhood": "Clinton Hill",
+   "rent": 3600,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "2/1/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-1000-fulton-st-5e-1.jpg",
+    "img/se-1000-fulton-st-5e-2.jpg",
+    "img/se-1000-fulton-st-5e-3.jpg",
+    "img/se-1000-fulton-st-5e-4.jpg",
+    "img/se-1000-fulton-st-5e-5.jpg",
+    "img/se-1000-fulton-st-5e-6.jpg",
+    "img/se-1000-fulton-st-5e-7.jpg",
+    "img/se-1000-fulton-st-5e-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Gut reno in a 1930 walk-up with wood floors, frosted French doors and exposed brick, but standard ceilings, small single-window bedrooms, a narrow living room with a galley kitchen at one end, and generic finishes; photos are real and unstaged."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,600 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Fulton St here is a wide, busy commercial street with buses and few trees; roof photo shows brownstone side streets nearby."
+    },
+    "neighborhood": {
+     "score": 4.5,
+     "confidence": "high",
+     "reason": "Clinton Hill."
+    }
+   },
+   "flags": [
+    "Gut-renovated pre-war",
+    "No sq ft stated",
+    "Shared roof deck"
+   ],
+   "image": "img/se-1000-fulton-st-5e-1.jpg"
+  },
+  {
+   "id": "se-1061-flushing-ave-3r",
+   "url": "https://streeteasy.com/building/1061-flushing-avenue-brooklyn/3r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1061 Flushing Avenue #3R",
+   "neighborhood": "East Williamsburg",
+   "rent": 3895,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "1/29/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-1061-flushing-ave-3r-1.jpg",
+    "img/se-1061-flushing-ave-3r-2.jpg",
+    "img/se-1061-flushing-ave-3r-3.jpg",
+    "img/se-1061-flushing-ave-3r-4.jpg",
+    "img/se-1061-flushing-ave-3r-5.jpg",
+    "img/se-1061-flushing-ave-3r-6.jpg",
+    "img/se-1061-flushing-ave-3r-7.jpg",
+    "img/se-1061-flushing-ave-3r-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Real (tenant-occupied) photos show a decent open living/dining room with warm wood floors, but its only windows are small high transoms; two bedrooms fit a full/queen bed, one with a door to a private balcony over rear yards and a tree; generic finishes and standard ceilings."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,895 asking."
+    },
+    "block": {
+     "score": 1.5,
+     "confidence": "med",
+     "reason": "Flushing Ave is a wide industrial truck route with little greenery."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "East Williamsburg."
+    }
+   },
+   "flags": [
+    "Occupied unit in photos",
+    "Private balcony",
+    "Relisted after 2 years",
+    "No sq ft stated"
+   ],
+   "image": "img/se-1061-flushing-ave-3r-1.jpg"
+  },
+  {
+   "id": "se-120-orchard-st-1",
+   "url": "https://streeteasy.com/building/120-orchard-street-new_york/1",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "120 Orchard Street #1",
+   "neighborhood": "Lower East Side",
+   "rent": 2999,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 350,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-120-orchard-st-1-1.jpg",
+    "img/se-120-orchard-st-1-2.jpg",
+    "img/se-120-orchard-st-1-3.jpg",
+    "img/se-120-orchard-st-1-4.jpg",
+    "img/se-120-orchard-st-1-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Pre-war tenement studio with exposed brick and wood floors, but compact with an open galley kitchen, standard/low soffited ceilings, dated bath, and two windows that look onto a nearby wall (likely low floor); the bed/table shots are virtually staged."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,999 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Orchard St by Delancey is narrow but a busy LES nightlife/retail strip with few trees, next to the Delancey St subway."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Lower East Side."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Small, about 350 sq ft (guess)",
+    "Repeatedly relisted",
+    "Low floor, limited light (guess)"
+   ],
+   "image": "img/se-120-orchard-st-1-1.jpg"
+  },
+  {
+   "id": "se-1209-dekalb-ave-408",
+   "url": "https://streeteasy.com/building/1209-dekalb/408",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1209 Dekalb Avenue #408",
+   "neighborhood": "Bushwick",
+   "rent": 2995,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-1209-dekalb-ave-408-1.jpg",
+    "img/se-1209-dekalb-ave-408-2.jpg",
+    "img/se-1209-dekalb-ave-408-3.jpg",
+    "img/se-1209-dekalb-ave-408-4.jpg",
+    "img/se-1209-dekalb-ave-408-5.jpg",
+    "img/se-1209-dekalb-ave-408-6.jpg",
+    "img/se-1209-dekalb-ave-408-7.jpg",
+    "img/se-1209-dekalb-ave-408-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Generic 2013 mid-rise: decent open living/kitchen and wood floors with ok light, but low ceilings with soffits, plain white box rooms, small bedroom and views of brick towers; no character."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,995 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Dekalb Ave by Broadway is a busy avenue beside the elevated J/M/Z with a big modern building and few trees."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction (2013)",
+    "Virtually staged photos",
+    "Available now",
+    "Relisted after 4 years",
+    "In-unit washer/dryer",
+    "No sq ft stated"
+   ],
+   "image": "img/se-1209-dekalb-ave-408-1.jpg"
+  },
+  {
+   "id": "se-160-havemeyer-st-28",
+   "url": "https://streeteasy.com/building/160-havemeyer-street-brooklyn/28",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "160 Havemeyer Street #28",
+   "neighborhood": "Williamsburg",
+   "rent": 3497,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 500,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-160-havemeyer-st-28-1.jpg",
+    "img/se-160-havemeyer-st-28-2.jpg",
+    "img/se-160-havemeyer-st-28-3.jpg",
+    "img/se-160-havemeyer-st-28-4.jpg",
+    "img/se-160-havemeyer-st-28-5.jpg",
+    "img/se-160-havemeyer-st-28-6.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Pre-war tenement with wood floors, three windows and a usable living/dining room, but standard ceilings, generic reno finishes and windows face a brick wall/fire escape; living room and bedroom look virtually staged."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,497 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Havemeyer St here is a busy retail strip with shops on the ground floor and some street trees, a block from the elevated J/M/Z on Broadway."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Relisted after a 16-month gap",
+    "No sq ft stated"
+   ],
+   "image": "img/se-160-havemeyer-st-28-1.jpg"
+  },
+  {
+   "id": "se-24-fayette-st-4e",
+   "url": "https://streeteasy.com/building/24-fayette-street-brooklyn/4e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "24 Fayette Street #4E",
+   "neighborhood": "Bushwick",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": 3306,
+   "concession": "1 month free, 18-month lease",
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-24-fayette-st-4e-1.jpg",
+    "img/se-24-fayette-st-4e-2.jpg",
+    "img/se-24-fayette-st-4e-3.jpg",
+    "img/se-24-fayette-st-4e-4.jpg",
+    "img/se-24-fayette-st-4e-5.jpg",
+    "img/se-24-fayette-st-4e-6.jpg",
+    "img/se-24-fayette-st-4e-7.jpg",
+    "img/se-24-fayette-st-4e-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Bright new-construction unit with big corner windows looking at row houses and trees, decent open kitchen and wood floors, but generic finishes, standard ceilings and no pre-war character; living areas appear virtually staged."
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,500 asking, $3,306 net effective."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Fayette St is a short side street of row houses with some trees, but a block from Broadway's elevated J/M line and its noise (guess from window views and map)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction",
+    "Virtually staged photos",
+    "Available now",
+    "Net effective with 1 month free",
+    "In-unit washer/dryer",
+    "No sq ft stated"
+   ],
+   "image": "img/se-24-fayette-st-4e-1.jpg"
+  },
+  {
+   "id": "se-26-saint-marks-pl-400",
+   "url": "https://streeteasy.com/building/26-st-marks-place-new_york/400",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "26 Saint Marks Place #400",
+   "neighborhood": "East Village",
+   "rent": 3400,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-26-saint-marks-pl-400-1.jpg",
+    "img/se-26-saint-marks-pl-400-2.jpg",
+    "img/se-26-saint-marks-pl-400-3.jpg",
+    "img/se-26-saint-marks-pl-400-4.jpg",
+    "img/se-26-saint-marks-pl-400-5.jpg",
+    "img/se-26-saint-marks-pl-400-6.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.0,
+     "confidence": "med",
+     "reason": "Pre-war room with brick fireplace, good light and real length for bed plus couch plus desk; dated kitchen and bath, rear view rather than a tree-lined street."
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,400 asking."
+    },
+    "block": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "St Marks Place between 2nd and 3rd Ave is the East Village nightlife and tourist strip: loud and crowded, though the unit faces the back."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Available now",
+    "4th-floor walk-up",
+    "On St Marks nightlife strip (unit faces rear)",
+    "Heat/hot water included",
+    "No dogs",
+    "About 450 sq ft (guess)"
+   ],
+   "image": "img/se-26-saint-marks-pl-400-1.jpg"
+  },
+  {
+   "id": "se-27-avenue-c-c",
+   "url": "https://streeteasy.com/building/27-avenue-c-new_york/c",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "27 Avenue C #C",
+   "neighborhood": "East Village",
+   "rent": 3700,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-27-avenue-c-c-1.jpg",
+    "img/se-27-avenue-c-c-2.jpg",
+    "img/se-27-avenue-c-c-3.jpg",
+    "img/se-27-avenue-c-c-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.0,
+     "confidence": "low",
+     "reason": "Pre-war bones (crown molding, brick, tall windows) and nice renovation with W/D, but staged photos hide true size and the windows face a fire escape."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,700 asking."
+    },
+    "block": {
+     "score": 2.0,
+     "confidence": "med",
+     "reason": "Avenue C near Houston/E 2nd St: wide avenue with bus traffic and mixed buildings, some trees, not a quiet side street."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Possibly virtually staged photos",
+    "Washer/dryer in unit",
+    "Available now",
+    "Only 4 real unit photos (rest are neighborhood stock images)",
+    "Rent up 37% vs last ask ($2,695 in 12/2023)",
+    "Small, about 400 sq ft (guess)"
+   ],
+   "image": "img/se-27-avenue-c-c-1.jpg"
+  },
+  {
+   "id": "se-294-broome-st-5a",
+   "url": "https://streeteasy.com/building/294-broome-street-new_york/5a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "294 Broome Street #5A",
+   "neighborhood": "Lower East Side",
+   "rent": 3800,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 500,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-294-broome-st-5a-1.jpg",
+    "img/se-294-broome-st-5a-2.jpg",
+    "img/se-294-broome-st-5a-3.jpg",
+    "img/se-294-broome-st-5a-4.jpg",
+    "img/se-294-broome-st-5a-5.jpg",
+    "img/se-294-broome-st-5a-6.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.0,
+     "confidence": "med",
+     "reason": "2000-built box: lowish ceilings with soffits, narrow living/kitchen strip, dated bath; wood floors and a balcony are the pluses."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,800 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Busy LES stretch of Broome near the Bowery, mid-rise tenements, few trees, nightlife nearby; balcony photo shows a bright, lively street."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Lower East Side."
+    }
+   },
+   "flags": [
+    "Available now",
+    "Relisted after ~2 years off market",
+    "Rent up 27% vs 2024 ask ($2,995 to $3,800)",
+    "Small, about 500 sq ft (guess)",
+    "Not pre-war (2000)"
+   ],
+   "image": "img/se-294-broome-st-5a-1.jpg"
+  },
+  {
+   "id": "se-307-cornelia-st-4r",
+   "url": "https://streeteasy.com/building/307-cornelia-street-brooklyn/4r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "307 Cornelia Street #4R",
+   "neighborhood": "Bushwick",
+   "rent": 3350,
+   "rent_kind": "total",
+   "net_effective": 2871,
+   "concession": "2 months free, 14-month lease",
+   "beds": "1 bed",
+   "sqft": 550,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-307-cornelia-st-4r-1.jpg",
+    "img/se-307-cornelia-st-4r-2.jpg",
+    "img/se-307-cornelia-st-4r-3.jpg",
+    "img/se-307-cornelia-st-4r-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Gut-renovated with exposed brick, light wood floors, balcony door and decent kitchen, but standard ceilings and compact rooms; living room and bedroom images look AI-rendered, so true size and light are unclear."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$3,350 total, $2,871 net effective."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Cornelia St near Wyckoff Ave is a residential row-house block with some street trees, a few blocks from the Myrtle-Wyckoff hub (guess from window view and map)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Virtually staged / likely AI-rendered photos",
+    "Available now",
+    "Net effective with 2 months free",
+    "Relisted after about 2 months off market",
+    "In-unit washer/dryer",
+    "Private balcony"
+   ],
+   "image": "img/se-307-cornelia-st-4r-1.jpg"
+  },
+  {
+   "id": "se-319-w-76th-st-6",
+   "url": "https://streeteasy.com/building/319-west-76-street-new_york/6",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "319 West 76th Street #6",
+   "neighborhood": "Upper West Side",
+   "rent": 3250,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 300,
+   "sqft_is_guess": true,
+   "available": "1/1/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-319-w-76th-st-6-1.jpg",
+    "img/se-319-w-76th-st-6-2.jpg",
+    "img/se-319-w-76th-st-6-3.jpg",
+    "img/se-319-w-76th-st-6-4.jpg",
+    "img/se-319-w-76th-st-6-5.jpg",
+    "img/se-319-w-76th-st-6-6.jpg",
+    "img/se-319-w-76th-st-6-7.jpg",
+    "img/se-319-w-76th-st-6-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Pre-war brownstone with tall ceilings, a big tree-view window, brick and wood floors, but only about 300 sq ft with a ladder loft and little wall space"
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,250 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "W 76th between West End and Riverside: quiet residential brownstone block with street trees, two blocks from Riverside Park."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Small, about 300 sq ft (guess)",
+    "Sleeping loft via ladder",
+    "Rent up 49% vs last rental ($2,175 in 5/2024)",
+    "Listed by owner"
+   ],
+   "image": "img/se-319-w-76th-st-6-1.jpg"
+  },
+  {
+   "id": "se-338-e-11th-st-9",
+   "url": "https://streeteasy.com/building/338-east-11-street-new_york/9",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "338 East 11th Street #9",
+   "neighborhood": "East Village",
+   "rent": 3175,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "1/1/2027",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-338-e-11th-st-9-1.jpg",
+    "img/se-338-e-11th-st-9-2.jpg",
+    "img/se-338-e-11th-st-9-3.jpg",
+    "img/se-338-e-11th-st-9-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Pre-war studio with exposed brick, decorative fireplace and warm wood floors; real photos show a usable rectangular room, a renovated kitchen nook with full-size appliances and a door to a small private balcony over rear yards, but ceilings are standard and the space is compact; cover photo is virtually staged."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,175 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "East 11th between 1st and 2nd Ave is a narrow walk-up side street with some trees, but in the busy East Village bar/restaurant zone (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Virtually staged cover photo",
+    "Small, about 400 sq ft (guess)",
+    "Private balcony",
+    "Relisted after about 6 months"
+   ],
+   "image": "img/se-338-e-11th-st-9-1.jpg"
+  },
+  {
+   "id": "se-750-washington-ave-4",
+   "url": "https://streeteasy.com/building/750-washington-avenue-brooklyn/4",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "750 Washington Avenue #4",
+   "neighborhood": "Prospect Heights",
+   "rent": 3600,
+   "rent_kind": "base",
+   "net_effective": 3300,
+   "concession": "1.5 months free, 18-month lease",
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T21:05:00Z",
+   "images": [
+    "img/se-750-washington-ave-4-1.jpg",
+    "img/se-750-washington-ave-4-2.jpg",
+    "img/se-750-washington-ave-4-3.jpg",
+    "img/se-750-washington-ave-4-4.jpg",
+    "img/se-750-washington-ave-4-5.jpg",
+    "img/se-750-washington-ave-4-6.jpg",
+    "img/se-750-washington-ave-4-7.jpg",
+    "img/se-750-washington-ave-4-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Pre-war walk-up with old radiators and bright windows, but a gut reno with whitewashed laminate-look floors, standard ceilings, a long narrow living room with the kitchen along one wall, and a small bedroom that barely fits a bed; cover and bedroom shots are virtually staged copies of empty rooms."
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,600 asking, $3,300 net effective."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Washington Ave is a busy two-way avenue with shops, though near leafy Prospect Heights side streets and the museum; bedroom window shows some trees."
+    },
+    "neighborhood": {
+     "score": 4.5,
+     "confidence": "high",
+     "reason": "Prospect Heights."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Available now",
+    "Net effective with 1.5 months free",
+    "Relisted after 6 years",
+    "Small bedroom",
+    "No sq ft stated"
+   ],
+   "image": "img/se-750-washington-ave-4-1.jpg"
   }
  ]
 }
