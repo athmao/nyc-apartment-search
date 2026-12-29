@@ -10461,7 +10461,13 @@
    "available": "2/1/2027",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-624-e-11th-st-2d-1.jpg",
+    "img/se-624-e-11th-st-2d-2.jpg",
+    "img/se-624-e-11th-st-2d-3.jpg",
+    "img/se-624-e-11th-st-2d-4.jpg",
+    "img/se-624-e-11th-st-2d-5.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 2.5,
@@ -10485,9 +10491,9 @@
     }
    },
    "flags": [
-    "No fee",
-    "No photos saved: feed page is at its file limit"
-   ]
+    "No fee"
+   ],
+   "image": "img/se-624-e-11th-st-2d-1.jpg"
   },
   {
    "id": "se-834-pacific-st-603",
@@ -10508,7 +10514,12 @@
    "available": "Available now",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-834-pacific-st-603-1.jpg",
+    "img/se-834-pacific-st-603-2.jpg",
+    "img/se-834-pacific-st-603-3.jpg",
+    "img/se-834-pacific-st-603-4.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 2,
@@ -10534,9 +10545,9 @@
    "flags": [
     "Virtually staged photos",
     "New construction",
-    "Available now",
-    "No photos saved: feed page is at its file limit"
-   ]
+    "Available now"
+   ],
+   "image": "img/se-834-pacific-st-603-1.jpg"
   },
   {
    "id": "se-132-w-71st-st-7",
@@ -10557,7 +10568,13 @@
    "available": "Available now",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-132-w-71st-st-7-1.jpg",
+    "img/se-132-w-71st-st-7-2.jpg",
+    "img/se-132-w-71st-st-7-3.jpg",
+    "img/se-132-w-71st-st-7-4.jpg",
+    "img/se-132-w-71st-st-7-5.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 4,
@@ -10583,9 +10600,9 @@
    "flags": [
     "Virtually staged photos",
     "Co-op: board approval likely",
-    "Available now",
-    "No photos saved: feed page is at its file limit"
-   ]
+    "Available now"
+   ],
+   "image": "img/se-132-w-71st-st-7-1.jpg"
   },
   {
    "id": "se-19-clinton-st-305",
