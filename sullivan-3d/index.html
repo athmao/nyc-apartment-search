@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>150 Sullivan St #34 in 3D</title>
+<meta name="claude:search" content="An interactive, to-scale 3D model of a small SoHo studio apartment that you can rotate, zoom and view from above. It shows the walls, windows, kitchen, entry door, bathroom and an odd shower alcove with a half wall, plus labeled dimensions and a choice of tatami mat layouts and futon mattress directions. A table lists each measurement, how it was estimated from listing photos, and how it compares with the listing's floor plan. Similar to a dollhouse view or a 3D floor plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#15130f);--ink:light-dark(#1f1c17,#efe9df);--mut:light-dark(#625b50,#b3aa9b);--line:light-dark(#d9d2c5,#3a352c);--panel:light-dark(#ffffff,#1f1c17);--acc:#b8862b;--plan:#d23a2a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1240px;margin:0 auto;padding:0 16px}
+header{padding-top:20px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;font-weight:800}
+h2{font-size:24px;line-height:1.15;margin:36px 0 10px}
+p{max-width:70ch}
+.lede{color:var(--mut);margin:0 0 14px}
+#stage{position:relative;height:min(72vh,680px);min-height:420px;background:light-dark(#e9e4da,#0f0e0b);border-top:1px solid var(--line);border-bottom:1px solid var(--line);touch-action:none;overflow:hidden}
+#stage canvas{display:block;width:100%;height:100%}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:12px;font-weight:600;padding:2px 7px;border-radius:10px;background:rgba(255,255,255,.88);color:#1f1c17;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.lb.dim{background:#1f1c17;color:#fff}
+.lb.plan{background:var(--plan);color:#fff}
+.lb.room{background:rgba(255,255,255,.7);box-shadow:none;color:#3b352b}
+#loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:6px 16px;max-width:1240px;margin:0 auto;align-items:center}
+.cap{font-size:14px;font-weight:600;color:var(--mut);width:64px}
+button{font:600 15px Manrope,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:8px 0}
+.fig{border-top:4px solid var(--ink);padding-top:8px}
+.fig b{display:block;font-size:34px;line-height:1.05;font-weight:800}
+.fig span{color:var(--mut);font-size:14px}
+.cmp{margin:6px 0 16px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:center;margin:8px 0}
+.row .lbl{font-size:14px;color:var(--mut)}
+.trk{display:grid;gap:3px}
+.b{height:22px;border-radius:4px;display:flex;align-items:center;padding:0 8px;font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
+.b.p{background:var(--plan)}.b.e{background:#2f2a22}
+:root[data-theme=dark] .b.e{background:#8a7a5c}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .b.e{background:#8a7a5c}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.src{font-size:13px;color:var(--mut)}
+ul{padding-left:20px;max-width:70ch}
+footer{max-width:1240px;margin:28px auto 40px;padding:0 16px;color:var(--mut);font-size:13px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body><!--tabs:start--><style>.sitetabs{position:sticky;top:0;z-index:50;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;background:#2a1d18;font:600 14px/1 system-ui,-apple-system,sans-serif;scrollbar-width:none}.sitetabs::-webkit-scrollbar{display:none}.sitetabs a{flex:0 0 auto;color:#f6efe9;text-decoration:none;padding:10px 14px;border-radius:8px;opacity:.8}.sitetabs a:hover{opacity:1;background:rgba(255,255,255,.08)}.sitetabs a[aria-current=page]{opacity:1;background:#f6efe9;color:#2a1d18}.sitetabs a:focus-visible{outline:3px solid #5fbf86;outline-offset:1px}</style><nav class="sitetabs" aria-label="Pages"><a href="../">Feed</a><a href="../sullivan-3d/" aria-current="page">150 Sullivan 3D</a><a href="../south-oxford-plan/">48 S Oxford plan</a><a href="../criteria/">Search criteria</a></nav><!--tabs:end-->
+<header>
+<h1>150 Sullivan St #34, to scale</h1>
+<p class="lede">West is the window wall, east is the entry door wall, north is the bath, shower and kitchen side, and south is the plain wall facing the kitchen. Drag to turn, pinch to zoom. Tatami and futon are at your sizes. Room sizes come from things of known size in the listing photos, not from the listing's floor plan, which makes the place look much bigger than it is.</p>
+</header>
+
+<div id="stage"><div id="loading">Loading the 3D model…</div><div id="labels"></div></div>
+<div class="bar">
+<button id="v3d" aria-pressed="true">3D view</button>
+<button id="vtop" aria-pressed="false">From above</button>
+<button id="vlow" aria-pressed="false">Low walls</button>
+<button id="vplan" aria-pressed="false">Listing plan size</button>
+<button id="vlab" aria-pressed="true">Labels</button>
+</div>
+<div class="bar"><span class="cap">Tatami</span>
+<button id="m3w" aria-pressed="true">3 along windows</button>
+<button id="m3s" aria-pressed="false">3 along south wall</button>
+<button id="m45" aria-pressed="false">4½ square</button>
+<button id="m6" aria-pressed="false">6 mats</button>
+<button id="m0" aria-pressed="false">No mats</button>
+</div>
+<div class="bar"><span class="cap">Futon</span>
+<button id="fns" aria-pressed="true">Head to south wall</button>
+<button id="few" aria-pressed="false">Head to window wall</button>
+<button id="f0" aria-pressed="false">No futon</button>
+</div>
+
+<main>
+<div class="figs">
+<div class="fig"><b>≈250 sq ft</b><span>whole unit, bath and shower included (215 to 290)</span></div>
+<div class="fig"><b>16′6″ × 15′9″</b><span>north–south by east–west, inside the walls</span></div>
+<div class="fig"><b>12′2″</b><span>living space from the bath wall to the south wall</span></div>
+<div class="fig"><b>9′9″</b><span>ceiling height (9′3″ to 10′3″)</span></div>
+</div>
+
+<h2>The floor plan overstates the room</h2>
+<p>The plan's "18′ × 17′" living room, drawn at the same scale, makes the whole unit about 22′6″ × 18′4″. Two separate chains of objects in the photos both put the north–south length near 16′6″.</p>
+<div class="cmp" id="cmp"></div>
+
+<h2>The shower alcove</h2>
+<p>The plan shows the shower as a plain box beside the bath. In the photos it's a tall white box, about 7′8″ high and open at the front, wrapped by a waist-high half wall with cut-off corners and built-in shelves. A raised step about 6″ high runs from under the wall sink to the half wall, and you get into the shower from the sink side. Together they stick out about 2′ past the bath wall, across about 5′9″ of the room.</p>
+
+<h2>Your sleeping area</h2>
+<p>All mat layouts sit in the southwest corner, against the window wall and the south wall. The futon mattress buttons turn it either way on whichever mats you pick.</p>
+<table class="stack">
+<thead><tr><th>Tatami</th><th>Block</th><th>Gap to shower step</th><th>Gap to entry wall</th><th>Futon fits</th></tr></thead>
+<tbody>
+<tr><td>3 along windows</td><td>5′11″ × 8′10½″</td><td>1′3″</td><td>7′11″</td><td>Head to south wall. Turned, it hangs about 1′ off the east edge.</td></tr>
+<tr><td>3 along south wall</td><td>8′10½″ × 5′11″</td><td>4′3″</td><td>4′11″</td><td>Head to window wall. Turned, it hangs about 1′ off the north edge.</td></tr>
+<tr><td>4½ square</td><td>8′10½″ × 8′10½″</td><td>1′3″</td><td>4′11″</td><td>Either way, with about 2′ to spare.</td></tr>
+<tr><td>6 mats</td><td>11′10″ × 8′10½″</td><td>1′3″</td><td>2′0″</td><td>Either way.</td></tr>
+</tbody></table>
+<p>The 4½-mat square uses the usual pinwheel pattern: four full mats around a half mat in the middle. The radiator and AC sit right at the west end of every layout, under the south window.</p>
+<h2>Every measurement</h2>
+<table class="stack">
+<thead><tr><th>Part</th><th>Estimate</th><th>Range</th><th>How I got it</th></tr></thead>
+<tbody id="tb"></tbody>
+</table>
+
+<h2>What the photos don't show</h2>
+<ul>
+<li>The inside of the bathroom. Its size and its small window come from the plan only.</li>
+<li>The middle of the south wall and whether there's a closet. No photo shows a closet.</li>
+<li>The exact depth of the step in the east wall by the entry. The plan draws one, and the photos fit it, but nothing measures it.</li>
+<li>The shower's inside depth. I set it from the plan's shower box; the photos only show it's roughly as deep as it is wide.</li>
+</ul>
+</main>
+<footer>Estimates from the 2026 StreetEasy listing photos and floor plan and the 2023 listing's photos. Photos were taken with a wide lens, so I measured from objects near the middle of each frame. A tape measure on a video tour would settle the ranges.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const ft=v=>{const s=v<0?'-':'';v=Math.abs(v);let f=Math.floor(v+1e-6),i=Math.round((v-f)*12);if(i===12){f++;i=0}return s+f+'′'+i+'″'};
+
+// ---------- data (feet; x = east from west wall, z = south from north wall) ----------
+const W=15.75, WS=14.42, D=16.5, NZ=7.5, H=9.75, T=0.4;
+const rows=[
+['Whole unit, north–south','16′6″','15′6″–17′9″','West wall: window bays and the pier between them sized from the window AC (about 19″), the radiator and the poster, plus the bath. East wall: the 2023 6-door wardrobe (about 7′8″), entry door, brick, fridge. Both come out near 16′6″. Plan implies 22′6″.'],
+['Whole unit, east–west (kitchen side)','15′9″','14′6″–17′0″','Bath door, sink wall, shower box and the kitchen run added along the north wall. Plan implies 18′4″.'],
+['East–west, south part','14′5″','13′3″–15′9″','Plan shows the east wall stepping in south of the entry. I kept its step, shrunk to about 1′4″.'],
+['Living space, bath wall to south wall','12′2″','11′3″–13′3″','West wall chain. Plan says 18′.'],
+['Ceiling','9′9″','9′3″–10′3″','About 1.9 times the fridge height in the kitchen photo.'],
+['South window','2′10″ wide','2′6″–3′2″','Window AC (about 19″) fills about two thirds of it. Plan draws it about 4′4″.'],
+['Wall between windows','5′9″','5′0″–6′3″','About 2.6 poster widths. It sticks out about 4″ from the window bays.'],
+['North window (fire escape)','3′2″ wide','2′10″–3′6″','About 1.9 poster widths in the kitchen-side photo.'],
+['Kitchen run','7′5″','6′9″–7′9″','Shelf column, sink base, 20″ range, 15″ cabinet, 24″ fridge in the corner. Plan agrees (about 7′4″).'],
+['Counter depth / height','2′0″ / 3′0″','standard','Standard cabinets.'],
+['Fridge','24″ × 62″ tall','22–24″, 60–64″','Apartment-size top-freezer, same front width as the range on screen but farther back.'],
+['Shower box','4′0″ wide outside, about 7′8″ tall','3′6″–4′4″ wide','Width against the range and cabinets; height about twice the half wall.'],
+['Half wall','3′6″ high, about 2′ out from the bath wall','1′6″–2′6″ out','Listing calls it waist height. Shape from the 2023 photos.'],
+['Step under shower and sink','about 6″ high','4″–8″','Read against the baseboards.'],
+['Bathroom','4′0″ × 4′0″','plan only','The plan\'s size, scaled down. No photo shows inside.'],
+['Entry door','3′0″','2′8″–3′0″','Next to about 2′ of bare brick past the fridge, which puts it closer to the kitchen than the plan draws it.']
+];
+document.getElementById('tb').innerHTML=rows.map(r=>'<tr>'+r.map((c,i)=>'<td'+(i===3?' class="src"':'')+'>'+c+'</td>').join('')+'</tr>').join('');
+
+const cmp=[['North–south',22.5,16.5,'22′6″','16′6″'],['East–west',18.33,15.75,'18′4″','15′9″'],['Area',395,250,'≈395 sq ft','≈250 sq ft']];
+document.getElementById('cmp').innerHTML=cmp.map(([l,p,e,pt,et])=>'<div class="row"><div class="lbl">'+l+'</div><div class="trk"><div class="b p" style="width:100%">Plan '+pt+'</div><div class="b e" style="width:'+(e/p*100).toFixed(1)+'%">Photos '+et+'</div></div></div>').join('');
+
+// ---------- 3D ----------
+const stage=document.getElementById('stage'), labelsEl=document.getElementById('labels');
+if(!window.THREE){document.getElementById('loading').textContent='The 3D model could not load here. The measurements below still apply.';}
+else{
+document.getElementById('loading').remove();
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+stage.prepend(renderer.domElement);
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(45,1,0.1,300);
+const ctr=new THREE.OrbitControls(cam,renderer.domElement);
+ctr.enableDamping=true; ctr.maxPolarAngle=Math.PI/2-0.03; ctr.minDistance=4; ctr.maxDistance=70;
+const C=new THREE.Vector3(W/2,1.5,D/2);
+scene.add(new THREE.HemisphereLight(0xffffff,0x8a7a66,0.75));
+const sun=new THREE.DirectionalLight(0xfff3e0,0.65); sun.position.set(-20,30,10); scene.add(sun);
+const fill=new THREE.DirectionalLight(0xffffff,0.25); fill.position.set(20,15,-10); scene.add(fill);
+
+const M=c=>new THREE.MeshLambertMaterial({color:c});
+const mat={wall:M(0xf3f0ea),brick:M(0xebe4d8),red:M(0x9c4a36),floor:M(0xc4935c),wood:M(0xb07e48),white:M(0xfbfaf7),cab:M(0xf4f2ee),steel:M(0xd9dcdf),dark:M(0x2a2a2a),glass:new THREE.MeshLambertMaterial({color:0xbfe3f2,transparent:true,opacity:0.35}),tile:M(0xfdfdfd),bed:M(0x8fa3b8),door:M(0xf7f5f0)};
+const walls=new THREE.Group(); scene.add(walls);
+const things=new THREE.Group(); scene.add(things);
+function box(x0,x1,y0,y1,z0,z1,m,g){const b=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,y1-y0,z1-z0),m);b.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);(g||things).add(b);return b}
+function seg(x1,z1,x2,z2,th,y0,y1,m,g){const dx=x2-x1,dz=z2-z1,L=Math.hypot(dx,dz);const b=new THREE.Mesh(new THREE.BoxGeometry(L,y1-y0,th),m);b.position.set((x1+x2)/2,(y0+y1)/2,(z1+z2)/2);b.rotation.y=-Math.atan2(dz,dx);(g||things).add(b);return b}
+function slab(pts,y0,y1,m,g){const s=new THREE.Shape();pts.forEach(([x,z],i)=>i?s.lineTo(x,-z):s.moveTo(x,-z));const ge=new THREE.ExtrudeGeometry(s,{depth:y1-y0,bevelEnabled:false});ge.rotateX(-Math.PI/2);const me=new THREE.Mesh(ge,m);me.position.y=y0;(g||things).add(me);return me}
+
+// floor
+slab([[0,0],[W,0],[W,NZ],[WS,NZ],[WS,D],[0,D]],-0.05,0,mat.floor);
+// wall with openings along one axis: openings [[a,b,sill,head],...]
+function wallZ(x0,x1,z0,z1,ops,m){let z=z0;ops.forEach(([a,b,s,h])=>{if(a>z)box(x0,x1,0,H,z,a,m,walls);if(s>0)box(x0,x1,0,s,a,b,m,walls);box(x0,x1,h,H,a,b,m,walls);z=b});if(z<z1)box(x0,x1,0,H,z,z1,m,walls)}
+function wallX(z0,z1,x0,x1,ops,m){let x=x0;ops.forEach(([a,b,s,h])=>{if(a>x)box(x,a,0,H,z0,z1,m,walls);if(s>0)box(a,b,0,s,z0,z1,m,walls);box(a,b,h,H,z0,z1,m,walls);x=b});if(x<x1)box(x,x1,0,H,z0,z1,m,walls)}
+const NW=[4.58,7.75,2.2,8.2], SW=[13.5,16.33,2.2,8.2], BW=[1.4,2.9,3.6,7.6];
+wallZ(-T,0,-T,D+T,[BW,NW,SW],mat.brick);                         // west (courtyard) wall
+[NW,SW,BW].forEach(([a,b,s,h])=>box(-0.25,-0.18,s,h,a,b,mat.glass,walls));
+box(0,0.33,0,H,7.75,13.5,mat.brick,walls);                          // pier between windows
+wallX(-T,0,-T,W+T,[],mat.wall);                                      // north wall
+wallX(D,D+T,-T,WS+T,[],mat.wall);                                    // south wall
+wallZ(WS,WS+T,NZ,D+T,[],mat.wall);                                   // east wall, south part
+box(WS,W+T,0,H,NZ,NZ+T,mat.wall,walls);                              // step by the entry
+wallZ(W,W+T,-T,NZ,[[4.4,7.4,0,6.9]],mat.wall);                       // east wall with entry
+box(W-0.03,W,0,H,2.33,4.4,mat.red,walls);                            // exposed brick past the fridge
+// bath
+wallX(4.0,4.33,0,4.33,[[0.33,2.67,0,6.9]],mat.wall);                 // bath south wall with door
+box(4.0,4.33,0,H,0,4.0,mat.wall,walls);                              // bath east wall
+// toilet
+box(1.6,2.6,0,1.35,0.0,0.6,mat.white); box(1.75,2.45,0,1.3,0.6,2.1,mat.white);
+// bath door (open into the room)
+seg(0.33,4.33,0.33+2.3*Math.sin(1.2),4.33+2.3*Math.cos(1.2),0.12,0,6.85,mat.door);
+// sink + mirror on bath wall
+box(2.95,4.1,2.55,2.85,4.33,5.0,mat.white); box(3.05,4.0,4.0,5.6,4.33,4.37,mat.glass);
+// shower box: two tall side walls + header
+box(4.33,4.58,0,7.67,0,4.33,mat.tile); box(8.08,8.33,0,7.67,0,4.33,mat.tile);
+box(4.33,8.33,7.33,7.67,3.95,4.33,mat.tile);
+box(5.9,6.3,6.2,6.45,0.05,0.4,mat.steel);                            // shower head
+// raised step under sink + shower
+slab([[2.8,4.33],[8.6,4.33],[8.6,5.6],[7.85,6.35],[5.0,6.35],[2.8,5.1]],0,0.5,mat.white);
+slab([[4.58,0],[8.08,0],[8.08,4.33],[4.58,4.33]],0,0.5,mat.white);
+// half wall with chamfered corners
+const hw=[[8.33,4.33],[8.33,5.4],[7.7,6.05],[5.3,6.05],[4.75,5.55]];
+for(let i=0;i<hw.length-1;i++)seg(hw[i][0],hw[i][1],hw[i+1][0],hw[i+1][1],0.33,0,3.5,mat.cab);
+for(let i=0;i<hw.length-1;i++)seg(hw[i][0],hw[i][1],hw[i+1][0],hw[i+1][1],0.5,3.5,3.6,mat.white);
+// kitchen
+box(8.33,9.0,3.0,7.5,0,1.9,mat.cab);                                 // open shelf column
+box(9.0,10.5,0,3.0,0,2.0,mat.cab); box(12.17,13.42,0,3.0,0,2.0,mat.cab);
+box(9.3,10.25,2.95,3.02,0.3,1.5,mat.steel);                          // sink bowl
+box(10.5,12.17,0,3.0,0,2.1,mat.white); box(10.5,12.17,3.0,3.6,0,0.25,mat.white); // 20" range
+box(10.7,11.97,1.0,2.2,2.1,2.12,mat.dark);
+box(9.0,13.42,4.6,7.1,0,1.05,mat.cab);                               // upper cabinets
+box(13.67,15.67,0,5.2,0,2.33,mat.white);                             // fridge
+box(13.67,15.67,6.0,7.1,0,1.05,mat.cab);
+// entry door, ajar
+seg(W,7.35,W-2.9*Math.cos(0.9),7.35-2.9*Math.sin(0.9),0.15,0,6.85,mat.door);
+// radiators + AC
+box(0.05,0.55,0,2.0,14.1,15.7,mat.white); box(0.05,0.55,0,2.0,5.4,6.9,mat.white);
+box(-0.3,0.6,2.2,3.2,14.1,15.7,mat.white);
+// tatami mats (35.5" x 71") and queen futon mattress (60" x 80"), chosen separately
+const tat=M(0xcfc48a), heri=M(0x2d3a2a), fut=M(0xf1ede4), pil=M(0xffffff), u=35.5/12, th=0.125, g=0.025, MX=0.6;
+function mat1(xa,xb,za,zb,grp){box(xa+g,xb-g,0,th,za+g,zb-g,tat,grp);
+const sq=Math.abs((xb-xa)-(zb-za))<0.1;
+if(sq)return;
+if(xb-xa>zb-za){box(xa+g,xb-g,th,th+0.01,za+g,za+0.12,heri,grp);box(xa+g,xb-g,th,th+0.01,zb-0.12,zb-g,heri,grp)}
+else{box(xa+g,xa+0.12,th,th+0.01,za+g,zb-g,heri,grp);box(xb-0.12,xb-g,th,th+0.01,za+g,zb-g,heri,grp)}}
+// each layout: name, block width (east-west) and depth (north-south) in half-mat units, mats as [col, colspan, row, rowspan] with col = east-west, row = north-south
+const LAY={
+m3w:{t:'3 tatami: 5′11″ × 8′10½″',w:2,d:3,m:[[0,2,0,1],[0,2,1,1],[0,2,2,1]]},
+m3s:{t:'3 tatami: 8′10½″ × 5′11″',w:3,d:2,m:[[0,1,0,2],[1,1,0,2],[2,1,0,2]]},
+m45:{t:'4½ tatami: 8′10½″ square',w:3,d:3,m:[[0,2,0,1],[2,1,0,2],[1,2,2,1],[0,1,1,2],[1,1,1,1]]},
+m6:{t:'6 tatami: 11′10″ × 8′10½″',w:4,d:3,m:[[0,2,0,1],[2,2,0,1],[0,1,1,2],[1,2,1,1],[3,1,1,2],[1,2,2,1]]}};
+for(const k in LAY){const L=LAY[k],grp=new THREE.Group();scene.add(grp);grp.visible=false;L.g=grp;
+const z0=D-L.d*u;L.m.forEach(([c,cs,r,rs])=>mat1(MX+c*u,MX+(c+cs)*u,z0+r*u,z0+(r+rs)*u,grp));}
+const futon=new THREE.Group(); scene.add(futon);
+const fm=box(0,5,th,th+0.5,0,80/12,fut,futon), fp=box(0,4.2,th+0.5,th+0.75,0,1.35,pil,futon);
+// listing-plan outline
+const planG=new THREE.Group(); scene.add(planG); planG.visible=false;
+{const P=[[0,0],[18.33,0],[18.33,12.5],[16.6,12.5],[16.6,22.5],[0,22.5],[0,0]].map(([x,z])=>new THREE.Vector3(x,0.06,z));
+const g=new THREE.BufferGeometry().setFromPoints(P);const l=new THREE.Line(g,new THREE.LineDashedMaterial({color:0xd23a2a,dashSize:0.6,gapSize:0.35}));l.computeLineDistances();planG.add(l);
+slab([[0,0],[18.33,0],[18.33,12.5],[16.6,12.5],[16.6,22.5],[0,22.5]],0.01,0.03,new THREE.MeshBasicMaterial({color:0xd23a2a,transparent:true,opacity:0.12}),planG);}
+
+// dimension lines
+const dimG=new THREE.Group(); scene.add(dimG);
+const LBL=[];
+function label(text,p,cls,grp){const e=document.createElement('div');e.className='lb '+(cls||'');e.textContent=text;labelsEl.appendChild(e);LBL.push({e,p:new THREE.Vector3(...p),g:grp||null});}
+function dim(a,b,text,off){const m=new THREE.LineBasicMaterial({color:0x1f1c17});const A=new THREE.Vector3(...a),B=new THREE.Vector3(...b);
+dimG.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([A,B]),m));
+const d=B.clone().sub(A).normalize(),n=new THREE.Vector3(-d.z,0,d.x).multiplyScalar(0.35);
+if(Math.abs(d.y)>0.9)n.set(0.35,0,0);
+[A,B].forEach(P=>dimG.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([P.clone().add(n),P.clone().sub(n)]),m)));
+label(text,[(a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2],'dim',dimG)}
+dim([-1.3,0.1,0],[-1.3,0.1,D],'16′6″ along the window wall');
+dim([0,0.1,-1.3],[W,0.1,-1.3],'15′9″ windows to entry wall');
+dim([0,0.1,D+1.3],[WS,0.1,D+1.3],'14′5″');
+dim([2.0,0.08,4.33],[2.0,0.08,D],'12′2″ living space');
+dim([6.6,0.6,4.33],[6.6,0.6,6.35],'2′ alcove');
+dim([8.33,3.7,2.5],[W,3.7,2.5],'7′5″ kitchen');
+dim([0.6,0,D-0.6],[0.6,H,D-0.6],'9′9″ ceiling');
+label('WEST: window wall',[-0.4,5.2,10.6],'plan');
+label('EAST: entry door wall',[W+0.5,5.2,5.9],'plan');
+label('NORTH: bath, shower, kitchen',[11.5,8.2,-0.4],'plan');
+label('SOUTH: wall facing the kitchen',[7.2,5.2,D+0.4],'plan');
+label('Bath (plan size)',[2.0,2.2,2.0],'room');
+label('Shower',[6.3,4.2,2.0],'room');
+label('Sink',[3.5,3.3,4.9],'room');
+label('20″ range',[11.3,3.9,1.0],'room');
+label('Fridge',[14.67,5.6,1.2],'room');
+label('Entry',[W-0.6,7.2,5.9],'room');
+label('S window ~2′10″',[0,8.7,14.9],'');
+label('N window ~3′2″',[0,8.7,6.15],'');
+label('AC',[0.2,3.6,14.9],'room');
+label('Listing plan: 22′6″ × 18′4″',[9.2,0.2,22.5],'plan',planG);
+for(const k in LAY){const L=LAY[k];label(L.t,[MX+L.w*u/2,0.4,D-L.d*u+0.35],'',L.g)}
+label('Queen futon mattress 5′ × 6′8″',[0,1.2,0],'',futon); const futLbl=LBL[LBL.length-1];
+
+let showLabels=true;
+const v=new THREE.Vector3();
+function placeLabels(){const w=stage.clientWidth,h=stage.clientHeight;
+for(const L of LBL){const vis=showLabels&&(!L.g||L.g.visible);if(!vis){L.e.style.display='none';continue}
+v.copy(L.p).project(cam);if(v.z>1||v.z<-1){L.e.style.display='none';continue}
+L.e.style.display='';L.e.style.left=((v.x+1)/2*w)+'px';L.e.style.top=((1-v.y)/2*h)+'px'}}
+
+function size(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size); ro.observe(stage); size();
+function view(top){ctr.target.copy(C);if(top){cam.position.set(C.x,34,C.z+0.01)}else{cam.position.set(C.x+16,17,C.z+20)}
+const far=cam.aspect<0.8?1.35:1;cam.position.sub(C).multiplyScalar(far).add(C);ctr.update()}
+view(false);
+function loop(){ctr.update();renderer.render(scene,cam);placeLabels();requestAnimationFrame(loop)}
+loop();
+
+const $=id=>document.getElementById(id);
+const tog=(b,on)=>b.setAttribute('aria-pressed',on);
+$('v3d').onclick=()=>{view(false);tog($('v3d'),true);tog($('vtop'),false)};
+$('vtop').onclick=()=>{view(true);tog($('vtop'),true);tog($('v3d'),false)};
+$('vlow').onclick=e=>{const on=walls.scale.y===1;walls.scale.y=on?0.4:1;tog(e.currentTarget,on)};
+$('vplan').onclick=e=>{planG.visible=!planG.visible;tog(e.currentTarget,planG.visible);if(planG.visible)view($('vtop').getAttribute('aria-pressed')==='true')};
+let curMats='m3w',curFut='ns';
+function layout(){for(const k in LAY)LAY[k].g.visible=k===curMats;
+['m3w','m3s','m45','m6','m0'].forEach(k=>tog($(k),k===curMats));
+[['fns','ns'],['few','ew'],['f0','']].forEach(([id,k])=>tog($(id),k===curFut));
+futon.visible=!!curFut; if(!curFut)return;
+const L=LAY[curMats]||{w:2,d:3}, bw=L.w*u, bd=L.d*u, z0=D-bd;
+if(curFut==='ns'){const fx=MX+Math.max(0,(bw-5)/2), fz=D-0.3-80/12;
+fm.scale.set(1,1,1);fm.rotation.y=0;fm.position.set(fx+2.5,th+0.25,fz+40/12);fp.rotation.y=0;fp.position.set(fx+2.5,th+0.625,D-0.3-0.85);futLbl.p.set(fx+2.5,1.2,fz+3)}
+else{const fx=MX+0.3, fz=z0+Math.max(0,(bd-5)/2), cz=bd>=5?fz+2.5:D-2.8;
+fm.rotation.y=Math.PI/2;fm.position.set(fx+40/12,th+0.25,cz);fp.rotation.y=Math.PI/2;fp.position.set(fx+0.85,th+0.625,cz);futLbl.p.set(fx+3.3,1.2,cz)}}
+['m3w','m3s','m45','m6'].forEach(k=>$(k).onclick=()=>{curMats=k;layout()});
+$('m0').onclick=()=>{curMats='m0';layout()};
+$('fns').onclick=()=>{curFut='ns';layout()};$('few').onclick=()=>{curFut='ew';layout()};$('f0').onclick=()=>{curFut='';layout()};
+layout();
+$('vlab').onclick=e=>{showLabels=!showLabels;tog(e.currentTarget,showLabels)};
+}
+}
+</script>
+</body>
+</html>
