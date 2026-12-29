@@ -10623,7 +10623,13 @@
    "available": "2/6/2027",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-19-clinton-st-305-1.jpg",
+    "img/se-19-clinton-st-305-2.jpg",
+    "img/se-19-clinton-st-305-3.jpg",
+    "img/se-19-clinton-st-305-4.jpg",
+    "img/se-19-clinton-st-305-5.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 2,
@@ -10647,9 +10653,9 @@
     }
    },
    "flags": [
-    "Low-quality photos",
-    "No photos saved: feed page is at its file limit"
-   ]
+    "Low-quality photos"
+   ],
+   "image": "img/se-19-clinton-st-305-1.jpg"
   },
   {
    "id": "se-1636-dekalb-ave-4a",
@@ -10670,7 +10676,12 @@
    "available": "Available now",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-1636-dekalb-ave-4a-1.jpg",
+    "img/se-1636-dekalb-ave-4a-2.jpg",
+    "img/se-1636-dekalb-ave-4a-3.jpg",
+    "img/se-1636-dekalb-ave-4a-4.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 2,
@@ -10696,9 +10707,9 @@
    "flags": [
     "Rent stabilized",
     "Income restricted: 421-a, 130% AMI",
-    "Tenant pays heat and hot water",
-    "No photos saved: feed page is at its file limit"
-   ]
+    "Tenant pays heat and hot water"
+   ],
+   "image": "img/se-1636-dekalb-ave-4a-1.jpg"
   },
   {
    "id": "se-24-monitor-st-4i",
@@ -10719,7 +10730,13 @@
    "available": "1/11/2027",
    "listed_on": "12/28/2026",
    "first_seen": "2026-12-29T01:57:00Z",
-   "images": [],
+   "images": [
+    "img/se-24-monitor-st-4i-1.jpg",
+    "img/se-24-monitor-st-4i-2.jpg",
+    "img/se-24-monitor-st-4i-3.jpg",
+    "img/se-24-monitor-st-4i-4.jpg",
+    "img/se-24-monitor-st-4i-5.jpg"
+   ],
    "scores": {
     "vibe": {
      "score": 3,
@@ -10742,9 +10759,8 @@
      "reason": "Williamsburg."
     }
    },
-   "flags": [
-    "No photos saved: feed page is at its file limit"
-   ]
+   "flags": [],
+   "image": "img/se-24-monitor-st-4i-1.jpg"
   },
   {
    "id": "se-253-nassau-ave-4",
