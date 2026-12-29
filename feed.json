@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T01:57:00Z",
+ "updated_at": "2026-12-29T20:27:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -141,6 +141,13 @@
    "looked_at": 32,
    "added": 14,
    "note": "Scheduled sweep of pages 1 and 2 of the saved search, all listed Dec 28. Added 14. Skipped featured and sponsored cards, 308 W 109th St and 936 West End Ave (above 90th St), 570 Fulton St (2025 23-story tower), 123 Melrose St and 54 Noll St (Denizen 2019 complex), 301 E 22nd St (1965 16-story co-op). Not opened this run: 101 Varet St #4D and 75 Wilson Ave #4L on page 2, and page 3 onward, which still shows Dec 28 listings (1504 8th Ave #3F, 253 Stockholm St #1B, 259 Jefferson St #1G, 115 Stanwix St #715, 34 Covert St #1N, 650 Kosciuszko St #2F, 93 Linden St #G4, 103 Varet St #4A, 187 Meserole St #3L, 592 Amsterdam Ave #15 and more); an on-demand sweep can pick them up. No photos saved: the feed page is at its 512-file limit."
+  },
+  {
+   "at": "2026-12-29T20:27:00Z",
+   "source": "Facebook",
+   "looked_at": 555,
+   "added": 5,
+   "note": "On-demand sweep of the 3 groups back to the Dec 26 21:17 UTC sweep (about 555 new posts loaded: lease take over 156, nycroom 165, NYC APARTMENTS FOR RENT 233), reaching the W 19th St Chelsea post and the Crown Heights $3,050 post seen then. Added 5: UWS W 85th 1BR, Chelsea W 27th studio, East Village E 12th 1BR, UWS W 72nd studio, W 63rd studio. Left out: over the cap (East Village 2BR $4,800, LES Ludlow 2BR $5,295, Prospect Heights Brooklyn Crossing 1BR about $4,700, UWS 93rd and Amsterdam 1BR $4,150, UWS 96th St 1BR $5,495, Tribeca studio sublet $4,500), fixed short sublets (West Village, Greenwich Village, Chelsea, LES, SoHo, Williamsburg, East Village, Downtown Brooklyn), plain broker rentals rather than takeovers (Chelsea 1BR $3,650, 13 W 82nd studio $3,800, Monitor St loft $3,595, Greenpoint rent-stabilized 2BR $3,395, Bed-Stuy Tompkins Ave 2BR $3,895, 201 E 12th studio $4,000), UWS 96th and Broadway studio $2,499 (above 90th St, no kitchen), a Brooklyn 2BR takeover near the J at $3,450 with no neighborhood, and a Bushwick Ave studio takeover at $2,400 (Feb to Jul) whose post link could not be found. The rest were rooms, people looking, ads and out-of-area posts. r/NYCapartments could not be read: Chrome is not allowed to open Reddit. Written to the GitHub repo, not the old Claude page."
   }
  ],
  "items": [
@@ -11030,6 +11037,280 @@
     "Price cut $80 on listing day"
    ],
    "image": "img/se-343-himrod-st-115-1.jpg"
+  },
+  {
+   "id": "fb-330-w-85th-st-1g",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3304767409721381/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "330 W 85th St #1G (Riverside to West End), prewar 1BR lease takeover",
+   "neighborhood": "Upper West Side",
+   "rent": 3995,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "Lease rent is $4,195; the tenants cover the $200 difference through July. Heat and water included; apply with the landlord, one month deposit, no broker fee",
+   "beds": "1BR",
+   "sqft": 460,
+   "sqft_is_guess": true,
+   "available": "Feb 1, 2027; lease runs through July 2027 with an option to renew",
+   "listed_on": "12/28/2026",
+   "first_seen": "2026-12-29T20:27:00Z",
+   "images": [
+    "img/fb-330-w-85th-st-1g-1.jpg",
+    "img/fb-330-w-85th-st-1g-2.jpg",
+    "img/fb-330-w-85th-st-1g-3.jpg",
+    "img/fb-330-w-85th-st-1g-4.jpg",
+    "img/fb-330-w-85th-st-1g-5.jpg",
+    "img/fb-330-w-85th-st-1g-6.jpg",
+    "img/fb-330-w-85th-st-1g-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Real photos of a renovated prewar 1BR with about 10 ft ceilings, wood floors, a 17x11.5 living room and a 14x11.5 bedroom that fits a queen and a desk; ground floor (1G), so light and tree views are limited"
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,995 asking, heat and water included."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "W 85th St between Riverside Dr and West End Ave is a quiet, tree-lined block of prewar walk-ups and brownstones a block from Riverside Park; the facade photo shows street trees"
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side, south of 90th St."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Ground floor",
+    "Elevator, virtual doorman, laundry in building",
+    "Floor plan in photos"
+   ]
+  },
+  {
+   "id": "fb-260-w-27th-st-studio",
+   "url": "https://www.facebook.com/groups/1651982041751861/posts/4858200001130033/",
+   "source": {
+    "type": "facebook",
+    "name": "NYC APARTMENTS FOR RENT",
+    "group_url": "https://www.facebook.com/groups/1651982041751861"
+   },
+   "title": "260 W 27th St studio, lease takeover with renewal option",
+   "neighborhood": "Chelsea",
+   "rent": 3400,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "Official takeover through building management, credit check, no application fee, one month deposit, utilities separate",
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": false,
+   "available": "Last week of Jan 2027 (earlier possible); lease ends Jun 30, 2027 with a renewal option",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-29T20:27:00Z",
+   "images": [
+    "img/fb-260-w-27th-st-studio-1.jpg",
+    "img/fb-260-w-27th-st-studio-2.jpg",
+    "img/fb-260-w-27th-st-studio-3.jpg",
+    "img/fb-260-w-27th-st-studio-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Main-room photos are virtually staged; the bones show a long room with a wide three-pane window onto a tree, wood floors and ordinary ceilings; new kitchen with in-unit washer-dryer, dated bath"
+    },
+    "price": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "$3,400 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "W 27th St between 7th and 8th Ave, by FIT, is a busier mid-block street with taller buildings (from knowledge of the street)"
+    },
+    "neighborhood": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "Chelsea: tier 4."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Virtually staged photos",
+    "Second-floor walk-up",
+    "In-unit washer-dryer",
+    "400+ sq ft stated"
+   ]
+  },
+  {
+   "id": "fb-e-12th-st-3rd-ave-1br",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3304849649713157/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "E 12th St at 3rd Ave 1BR, sublet with option for a new 12-month lease",
+   "neighborhood": "East Village",
+   "rent": 4095,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "Sublet Feb 1 to Apr 29, 2027, then an option for a new 12-month lease from May 1; income of 40x rent required; furnished as-is",
+   "beds": "1BR",
+   "sqft": null,
+   "sqft_is_guess": true,
+   "available": "Feb 1, 2027 (possibly sooner)",
+   "listed_on": "12/28/2026",
+   "first_seen": "2026-12-29T20:27:00Z",
+   "images": [
+    "img/fb-e-12th-st-3rd-ave-1br-1.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-2.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-3.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-4.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-5.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-6.jpg",
+    "img/fb-e-12th-st-3rd-ave-1br-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Real photos: exposed brick, a big skylight, crown molding and dark wood floors, central AC and in-unit washer-dryer, but the living room is narrow and small with no wall window shown"
+    },
+    "price": {
+     "score": 1,
+     "confidence": "high",
+     "reason": "$4,095 asking, just under the cap."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Unit faces E 12th St near 3rd Ave, which the poster calls very quiet; a residential East Village side street (from knowledge of the street)"
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village: tier 5."
+    }
+   },
+   "flags": [
+    "Sublet, new lease possible from May 1",
+    "Income 40x rent",
+    "Also posted in NYC APARTMENTS FOR RENT",
+    "Rooftop"
+   ]
+  },
+  {
+   "id": "fb-112-w-72nd-st-studio",
+   "url": "https://www.facebook.com/groups/nycroom/posts/30503943239294138/",
+   "source": {
+    "type": "facebook",
+    "name": "New York City Housing, Rooms, Apartments, Sublets",
+    "group_url": "https://www.facebook.com/groups/nycroom"
+   },
+   "title": "112 W 72nd St furnished studio, lease takeover",
+   "neighborhood": "Upper West Side",
+   "rent": 2900,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "Takeover or sublet, subject to owner approval; furnished",
+   "beds": "Studio",
+   "sqft": 270,
+   "sqft_is_guess": false,
+   "available": "Jan 1, 2027; lease ends Jul 31, 2027",
+   "listed_on": "12/28/2026",
+   "first_seen": "2026-12-29T20:27:00Z",
+   "images": [],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "No photos; 270 sq ft furnished studio on the 4th floor of an elevator building, too small for a separate bed, desk and couch"
+    },
+    "price": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "$2,900 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "W 72nd St between Columbus and Amsterdam is a wide, busy commercial crosstown street (from knowledge of the street)"
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side, south of 90th St."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Under 300 sq ft",
+    "No photos in post",
+    "Furnished"
+   ]
+  },
+  {
+   "id": "fb-w-63rd-st-studio",
+   "url": "https://www.facebook.com/groups/nycroom/posts/30473923805629415/",
+   "source": {
+    "type": "facebook",
+    "name": "New York City Housing, Rooms, Apartments, Sublets",
+    "group_url": "https://www.facebook.com/groups/nycroom"
+   },
+   "title": "W 63rd St studio by Lincoln Center, lease or sublet takeover",
+   "neighborhood": "Lincoln Square",
+   "rent": 2950,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "No broker fee",
+   "beds": "Studio",
+   "sqft": null,
+   "sqft_is_guess": true,
+   "available": "Jan 1, 2027 (flexible); lease end not stated",
+   "listed_on": "12/26/2026",
+   "first_seen": "2026-12-29T20:27:00Z",
+   "images": [
+    "img/fb-w-63rd-st-studio-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 1.5,
+     "confidence": "low",
+     "reason": "Three phone photos show a small room with a kitchenette (mini fridge, small sink) and a small bath; elevator, gym and concierge building"
+    },
+    "price": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "$2,950 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "W 63rd St by Lincoln Center is lined with towers and institutions (from knowledge of the street)"
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Lincoln Square: tier 3 with the Upper West Side."
+    }
+   },
+   "flags": [
+    "Takeover of a sublet or lease",
+    "Kitchenette only",
+    "Lease end not stated",
+    "Posted Dec 20 and again Dec 26"
+   ]
   }
  ]
 }
