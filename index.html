@@ -106,7 +106,28 @@ const money=n=>n==null?'':'$'+Number(n).toLocaleString('en-US');
 const tz='America/Los_Angeles';
 const when=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleString('en-US',{timeZone:tz,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PT'};
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
-const safeImg=u=>/^img\/[\w.-]+\.(jpg|jpeg|png|webp)$/i.test(u||'')?u:null;
+const REPO='athmao/nyc-apartment-search', BRANCH='main';
+let imgBase='';
+const safeImg=u=>/^img\/[\w.-]+\.(jpg|jpeg|png|webp)$/i.test(u||'')?imgBase+u:null;
+// Read the feed straight from the repo, so a sweep's push shows up without waiting for Pages to republish.
+// 1) the newest commit on main, then that exact commit's feed.json and photos (never stale);
+// 2) if the GitHub API is unreachable or rate limited, the branch's raw feed.json (can lag up to 5 minutes);
+// 3) if both fail, the copy that Pages published with the page.
+async function getJson(u,o){const r=await fetch(u,Object.assign({cache:'no-store'},o||{}));if(!r.ok)throw new Error(r.status);return r.json()}
+async function fetchFeed(){
+ try{
+  const ref=await getJson(`https://api.github.com/repos/${REPO}/git/ref/heads/${BRANCH}`);
+  const sha=ref&&ref.object&&ref.object.sha;
+  if(!/^[0-9a-f]{40}$/.test(sha||''))throw new Error('no sha');
+  const base=`https://raw.githubusercontent.com/${REPO}/${sha}/`;
+  return {f:await getJson(base+'feed.json'),base};
+ }catch(e){}
+ try{
+  const base=`https://raw.githubusercontent.com/${REPO}/${BRANCH}/`;
+  return {f:await getJson(base+'feed.json?t='+Date.now()),base};
+ }catch(e){}
+ return {f:await getJson('feed.json'),base:''};
+}
 const avg=(...a)=>{a=a.filter(v=>typeof v==='number');return a.length?a.reduce((x,y)=>x+y,0)/a.length:null};
 const r1=v=>v==null?null:Math.round(v*10)/10;
 const aptScore=it=>{const s=it.scores||{};return s.vibe||s.price?avg(s.vibe?.score,s.price?.score):s.fit?.score??null};
@@ -147,9 +168,8 @@ function render(){
 async function load(){
  $('refresh').disabled=true;$('refresh').textContent='Refreshing…';
  try{
-  const r=await fetch('feed.json',{cache:'no-store'});
-  if(!r.ok)throw new Error(r.status);
-  feed=await r.json();
+  const got=await fetchFeed();
+  feed=got.f;imgBase=got.base;
   $('upd').textContent=when(feed.updated_at)||'unknown';
   const names=[...new Set((feed.items||[]).map(it=>it.source?.name||it.source?.type).filter(Boolean))];
   const cur=$('src').value;

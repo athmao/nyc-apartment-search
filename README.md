@@ -13,6 +13,12 @@ There is no build step. Pages serves the `main` branch as is, and the feed page
 renders listings from `feed.json` in the browser, so adding a listing means
 editing `feed.json` and adding its photos.
 
+The feed page reads `feed.json` and its photos straight from the newest commit
+on `main` (through the GitHub API and raw.githubusercontent.com), so a sweep's
+push shows up on the next page load or Refresh, without waiting for Pages to
+republish. If that fails it falls back to the branch's raw file, then to the
+copy Pages published. Keep photo paths as `img/<file>` so they resolve in both.
+
 ## How a sweep adds listings
 
 1. Clone or pull the repo: `git clone https://github.com/athmao/nyc-apartment-search.git`
