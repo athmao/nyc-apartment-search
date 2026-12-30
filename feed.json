@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T04:40:00Z",
+ "updated_at": "2026-12-30T20:40:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -162,6 +162,13 @@
    "looked_at": 10,
    "added": 9,
    "note": "Redo of the Dec 29 evening sweep, whose push GitHub refused. Page 1 of the saved search back to 294 Broome St #5A (already in the feed). Skipped 2 featured cards and 1 sponsored card (2715 Fulton St, Cypress Hills) and 137 W 94th St #1 (above 90th St). 311 Grove St #1 and 917 Willoughby Ave #G are single rooms with no kitchen in two-family houses. Up to 8 photos each; no floor plans."
+  },
+  {
+   "at": "2026-12-30T20:40:00Z",
+   "source": "StreetEasy",
+   "looked_at": 16,
+   "added": 13,
+   "note": "Redo of the Dec 30 morning sweep, whose push GitHub refused, plus anything newer. Pages 1 and 2 of the saved search back to 311 Grove St #1 (already in the feed). Skipped featured and sponsored cards and 3 units at 20 Rockwell Pl (The Rocklyn, 2025 40-story tower). Up to 8 photos each, floor plans where the gallery had one."
   }
  ],
  "items": [
@@ -12629,6 +12636,769 @@
     "Relisted (listed 2/24/2026 at $1,650, cut to $1,600, delisted 3/3/2026)"
    ],
    "image": "img/se-917-willoughby-ave-g-1.jpg"
+  },
+  {
+   "id": "se-1035-fulton-st-5e",
+   "url": "https://streeteasy.com/building/1035-fulton-street-brooklyn/5e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1035 Fulton Street #5E",
+   "neighborhood": "Clinton Hill",
+   "rent": 3495,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 480,
+   "sqft_is_guess": true,
+   "available": "1/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-1035-fulton-st-5e-1.jpg",
+    "img/se-1035-fulton-st-5e-2.jpg",
+    "img/se-1035-fulton-st-5e-3.jpg",
+    "img/se-1035-fulton-st-5e-4.jpg",
+    "img/se-1035-fulton-st-5e-5.jpg",
+    "img/se-1035-fulton-st-5e-6.jpg",
+    "img/se-1035-fulton-st-5e-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Bright corner-ish unit with big steel-frame windows and a skyline view, but new-construction box with standard ceilings, PTAC units and a small irregular living room (about 8 by 10 ft per plan)."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,495 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Fulton Street is a commercial strip with bus traffic over the C line; not a quiet residential block, though brownstone streets are a block away."
+    },
+    "neighborhood": {
+     "score": 4.5,
+     "confidence": "high",
+     "reason": "Clinton Hill."
+    }
+   },
+   "flags": [
+    "New construction (2016)",
+    "Washer/dryer in unit",
+    "Available 1/1/2027",
+    "Small, about 480 sq ft (guess)",
+    "Floor plan included"
+   ],
+   "image": "img/se-1035-fulton-st-5e-1.jpg"
+  },
+  {
+   "id": "se-1052-willoughby-ave-2",
+   "url": "https://streeteasy.com/building/1052-willoughby-avenue-brooklyn/2",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1052 Willoughby Avenue #2",
+   "neighborhood": "Bushwick",
+   "rent": 3600,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 800,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-1052-willoughby-ave-2-1.jpg",
+    "img/se-1052-willoughby-ave-2-2.jpg",
+    "img/se-1052-willoughby-ave-2-3.jpg",
+    "img/se-1052-willoughby-ave-2-4.jpg",
+    "img/se-1052-willoughby-ave-2-5.jpg",
+    "img/se-1052-willoughby-ave-2-6.jpg",
+    "img/se-1052-willoughby-ave-2-7.jpg",
+    "img/se-1052-willoughby-ave-2-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Generic white-box gut reno with low ceilings and small windows; most photos are AI-staged, and the real shots show narrow rooms on a low floor with a street-level view."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,600 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Residential Bushwick stretch of Willoughby Ave near Central Ave, with rowhouses and parked cars; few street trees visible."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Available now",
+    "Duplex, second bedroom on lower level (likely below grade)",
+    "New construction finishes in 1931 building"
+   ],
+   "image": "img/se-1052-willoughby-ave-2-1.jpg"
+  },
+  {
+   "id": "se-118-kane-st-2a",
+   "url": "https://streeteasy.com/building/118-kane-street-brooklyn/2a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "118 Kane Street #2A",
+   "neighborhood": "Cobble Hill",
+   "rent": 3995,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 550,
+   "sqft_is_guess": true,
+   "available": "1/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-118-kane-st-2a-1.jpg",
+    "img/se-118-kane-st-2a-2.jpg",
+    "img/se-118-kane-st-2a-3.jpg",
+    "img/se-118-kane-st-2a-4.jpg",
+    "img/se-118-kane-st-2a-5.jpg",
+    "img/se-118-kane-st-2a-6.jpg",
+    "img/se-118-kane-st-2a-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Charming pre-war bones (brick fireplace, tin ceiling, wood floors, lots of windows into treetops) plus a private roof deck; ceilings look standard and rooms modest. All photos are labelled virtually staged."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,995 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "Kane Street in Cobble Hill: leafy brownstone and brick rowhouse block with a bike lane, quiet and residential."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Cobble Hill."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Private roof deck",
+    "Decorative fireplace",
+    "Top floor walk-up",
+    "Available 1/1/2027"
+   ],
+   "image": "img/se-118-kane-st-2a-1.jpg"
+  },
+  {
+   "id": "se-121-boerum-st-1h",
+   "url": "https://streeteasy.com/building/121-boerum-street-brooklyn/1h",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "121 Boerum Street #1H",
+   "neighborhood": "Williamsburg",
+   "rent": 3597,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 550,
+   "sqft_is_guess": true,
+   "available": "1/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-121-boerum-st-1h-1.jpg",
+    "img/se-121-boerum-st-1h-2.jpg",
+    "img/se-121-boerum-st-1h-3.jpg",
+    "img/se-121-boerum-st-1h-4.jpg",
+    "img/se-121-boerum-st-1h-5.jpg",
+    "img/se-121-boerum-st-1h-6.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Fresh generic gut reno on the ground floor; bed fills the narrow bedroom width, ordinary ceilings, and the view is a fenced patio facing a brick apartment block. Furnishings look virtually staged."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,597 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Boerum St near Bushwick Ave by the Williamsburg Houses: mid-rise public housing across the way, few trees visible; close to the L and J/M."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Patio (shared per text)",
+    "Washer/dryer in unit",
+    "Ground floor",
+    "Available 1/1/2027",
+    "Floor plan included"
+   ],
+   "image": "img/se-121-boerum-st-1h-1.jpg"
+  },
+  {
+   "id": "se-19-park-st-2e",
+   "url": "https://streeteasy.com/building/19-park-street-brooklyn/2e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "19 Park Street #2E",
+   "neighborhood": "Bushwick",
+   "rent": 3450,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-19-park-st-2e-1.jpg",
+    "img/se-19-park-st-2e-2.jpg",
+    "img/se-19-park-st-2e-3.jpg",
+    "img/se-19-park-st-2e-4.jpg",
+    "img/se-19-park-st-2e-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Exposed brick, beams and wood floors give real character, and the bedrooms look decently sized with good windows, but the living space is basically a long kitchen corridor and every photo is AI-edited and staged, so true condition is unclear."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,450 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Park St near Broadway sits under the J/M el by Flushing Av, at the gritty Bushwick, Williamsburg and Bed-Stuy edge; great transit but loud and light-industrial."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Photos AI-edited and staged (stated in listing)",
+    "No real living room, kitchen is a long corridor",
+    "Courtyard and roof deck claimed",
+    "Available now",
+    "No square footage given"
+   ],
+   "image": "img/se-19-park-st-2e-1.jpg"
+  },
+  {
+   "id": "se-203-bleecker-st-12",
+   "url": "https://streeteasy.com/building/203-bleecker-street-new_york/12",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "203 Bleecker Street #12",
+   "neighborhood": "Greenwich Village",
+   "rent": 4000,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 300,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-203-bleecker-st-12-1.jpg",
+    "img/se-203-bleecker-st-12-2.jpg",
+    "img/se-203-bleecker-st-12-3.jpg",
+    "img/se-203-bleecker-st-12-4.jpg",
+    "img/se-203-bleecker-st-12-5.jpg",
+    "img/se-203-bleecker-st-12-6.jpg",
+    "img/se-203-bleecker-st-12-7.jpg",
+    "img/se-203-bleecker-st-12-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Charming pre-war Village walk-up with wood floors and a cosy, quiet rear room, but tiny: about 300 sq ft, and the bedroom fits only a full bed wall to wall. $4,000 is steep for the space."
+    },
+    "price": {
+     "score": 1,
+     "confidence": "high",
+     "reason": "$4,000 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "Bleecker between Sixth Ave and MacDougal is the heart of the Village: cafes, bars and shops, a block from the West 4th hub. Lively and loud on the street, but this unit is at the rear."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenwich Village."
+    }
+   },
+   "flags": [
+    "Tiny, about 300 sq ft from the floor plan (estimate)",
+    "Bedroom 8'10\" x 6'5\"",
+    "Shower stall, no tub",
+    "3rd-floor walk-up",
+    "Heat and hot water included",
+    "Move-in deposit plus security deposit (2 months held)",
+    "Rent up 27% from $3,150 in 4/2025",
+    "Occupied photos mixed with older vacant photos",
+    "Open house Sun Jan 3, 1-2 PM ET",
+    "Asks a $4,000 move-in deposit on top of a $4,000 security deposit"
+   ],
+   "image": "img/se-203-bleecker-st-12-1.jpg"
+  },
+  {
+   "id": "se-21-monitor-st-1f",
+   "url": "https://streeteasy.com/building/21-monitor-street-brooklyn/1f",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "21 Monitor Street #1F",
+   "neighborhood": "Williamsburg",
+   "rent": 2897,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 320,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-21-monitor-st-1f-1.jpg",
+    "img/se-21-monitor-st-1f-2.jpg",
+    "img/se-21-monitor-st-1f-3.jpg",
+    "img/se-21-monitor-st-1f-4.jpg",
+    "img/se-21-monitor-st-1f-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 1.5,
+     "confidence": "med",
+     "reason": "Tiny low-ceilinged unit with small high windows that read as a basement; bed fills the bedroom and the living room is under 7 ft wide. Photos look virtually staged."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,897 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Monitor St near McCarren Park's east side: low rowhouse block with some trees, but close to the BQE and industrial edge."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Likely below-grade or garden level",
+    "Available now",
+    "Small, about 320 sq ft (guess)",
+    "Relisted (on market 11/2025 at $3,300)",
+    "Floor plan included"
+   ],
+   "image": "img/se-21-monitor-st-1f-1.jpg"
+  },
+  {
+   "id": "se-30-driggs-ave-1l",
+   "url": "https://streeteasy.com/building/30-driggs-avenue-brooklyn/1l",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "30 Driggs Avenue #1L",
+   "neighborhood": "Greenpoint",
+   "rent": 4050,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 700,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-30-driggs-ave-1l-1.jpg",
+    "img/se-30-driggs-ave-1l-2.jpg",
+    "img/se-30-driggs-ave-1l-3.jpg",
+    "img/se-30-driggs-ave-1l-4.jpg",
+    "img/se-30-driggs-ave-1l-5.jpg",
+    "img/se-30-driggs-ave-1l-6.jpg",
+    "img/se-30-driggs-ave-1l-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Private patio is a real plus, but it is a ground-floor railroad with a narrow living room, dated builder-grade kitchen and ordinary ceilings; interior shots look virtually staged."
+    },
+    "price": {
+     "score": 1,
+     "confidence": "high",
+     "reason": "$4,050 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Far east end of Driggs Ave near Meeker and the BQE edge of Greenpoint, a long walk to the G or L; vinyl-sided low buildings, mixed with light industrial."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenpoint."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Private patio",
+    "Available now",
+    "Ground floor",
+    "Relisted (on and off market since 2025)",
+    "Floor plan included"
+   ],
+   "image": "img/se-30-driggs-ave-1l-1.jpg"
+  },
+  {
+   "id": "se-335-w-76th-st-4a",
+   "url": "https://streeteasy.com/building/335-west-76-street-new_york/4a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "335 West 76th Street #4A",
+   "neighborhood": "Upper West Side",
+   "rent": 3495,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 500,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-335-w-76th-st-4a-1.jpg",
+    "img/se-335-w-76th-st-4a-2.jpg",
+    "img/se-335-w-76th-st-4a-3.jpg",
+    "img/se-335-w-76th-st-4a-4.jpg",
+    "img/se-335-w-76th-st-4a-5.jpg",
+    "img/se-335-w-76th-st-4a-6.jpg",
+    "img/se-335-w-76th-st-4a-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "Classic pre-war studio with high ceilings, moldings, fireplace and real room for bed, couch wall and desk; windows face brick buildings rather than trees, and the kitchen is small."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,495 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "West 76th between Riverside and West End is a quiet, tree-lined townhouse block in the historic district, a short walk to Riverside Park."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Available now",
+    "Decorative fireplace",
+    "Pre-war details",
+    "Walk-up, 4th floor (guess from unit 4A)",
+    "About 500 sq ft (guess)"
+   ],
+   "image": "img/se-335-w-76th-st-4a-1.jpg"
+  },
+  {
+   "id": "se-610-manhattan-ave-3a",
+   "url": "https://streeteasy.com/building/610-manhattan-avenue-brooklyn/3a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "610 Manhattan Avenue #3A",
+   "neighborhood": "Greenpoint",
+   "rent": 3950,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 750,
+   "sqft_is_guess": false,
+   "available": "2/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-610-manhattan-ave-3a-1.jpg",
+    "img/se-610-manhattan-ave-3a-2.jpg",
+    "img/se-610-manhattan-ave-3a-3.jpg",
+    "img/se-610-manhattan-ave-3a-4.jpg",
+    "img/se-610-manhattan-ave-3a-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Bright top-floor pre-war railroad with wood floors and good light, but a long narrow plan through a pass-through kitchen and dated finishes; real photos of an occupied, cluttered unit."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,950 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Manhattan Avenue at Nassau is Greenpoint's busy commercial strip with buses and shops below, though McCarren Park is steps away."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenpoint."
+    }
+   },
+   "flags": [
+    "Occupied, tenant's things in photos",
+    "Railroad layout",
+    "Above retail on a commercial avenue",
+    "Available 2/1/2027",
+    "750 sq ft (stated)",
+    "Floor plan included"
+   ],
+   "image": "img/se-610-manhattan-ave-3a-1.jpg"
+  },
+  {
+   "id": "se-624-e-11th-st-4b",
+   "url": "https://streeteasy.com/building/624-east-11-street-new_york/4b",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "624 East 11th Street #4B",
+   "neighborhood": "East Village",
+   "rent": 3099,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-624-e-11th-st-4b-1.jpg",
+    "img/se-624-e-11th-st-4b-2.jpg",
+    "img/se-624-e-11th-st-4b-3.jpg",
+    "img/se-624-e-11th-st-4b-4.jpg",
+    "img/se-624-e-11th-st-4b-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Pre-war tenement studio with wood floors, a tree outside the windows and room for bed plus couch and desk; ordinary ceilings and a dated narrow kitchen."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,099 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "East 11th between Avenues B and C: low tenement block with some street trees, a bit away from the busier avenues."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Occupied, tenant's furniture in photos",
+    "Available 2/1/2027",
+    "Relisted (on market 11/2025 and 1/2026 at $2,999)",
+    "Small, about 400 sq ft (guess)"
+   ],
+   "image": "img/se-624-e-11th-st-4b-1.jpg"
+  },
+  {
+   "id": "se-706-sackett-st-2l",
+   "url": "https://streeteasy.com/building/706-sackett-street-brooklyn/2l",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "706 Sackett Street #2L",
+   "neighborhood": "Park Slope",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-706-sackett-st-2l-1.jpg",
+    "img/se-706-sackett-st-2l-2.jpg",
+    "img/se-706-sackett-st-2l-3.jpg",
+    "img/se-706-sackett-st-2l-4.jpg",
+    "img/se-706-sackett-st-2l-5.jpg",
+    "img/se-706-sackett-st-2l-6.jpg",
+    "img/se-706-sackett-st-2l-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Pre-war walk-up with big windows full of trees, wood floors, a living room with real couch wall and a bedroom that fits bed plus desk; standard ceilings and a narrow railroad plan keep it from higher."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Tree-lined brick rowhouse block of Sackett between 4th and 5th Avenues; close to busy 4th Ave and the R entrance but the street itself looks leafy and low."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Park Slope."
+    }
+   },
+   "flags": [
+    "Occupied, owner's furniture in photos",
+    "Available 2/1/2027",
+    "Railroad layout",
+    "Small, about 450 sq ft (guess)",
+    "Floor plan included"
+   ],
+   "image": "img/se-706-sackett-st-2l-1.jpg"
+  },
+  {
+   "id": "se-85-e-3rd-st-c1",
+   "url": "https://streeteasy.com/building/85-east-3-street-new_york/c1",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "85 East 3rd Street #C1",
+   "neighborhood": "East Village",
+   "rent": 2850,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 375,
+   "sqft_is_guess": true,
+   "available": "12/31/2026",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-30T20:40:00Z",
+   "images": [
+    "img/se-85-e-3rd-st-c1-1.jpg",
+    "img/se-85-e-3rd-st-c1-2.jpg",
+    "img/se-85-e-3rd-st-c1-3.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Pre-war bones and wood floors, but a narrow shotgun layout with only two windows at the far end and plain finishes; the 'huge' claim looks generous."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,850 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "East 3rd between 1st and 2nd Avenues: tenement block with some trees, near busy 2nd Ave and the Bowery."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Only 3 photos",
+    "Long narrow layout",
+    "Heat and hot water included",
+    "Available 12/31/2026",
+    "Small, about 375 sq ft (guess)"
+   ],
+   "image": "img/se-85-e-3rd-st-c1-1.jpg"
   }
  ]
 }
