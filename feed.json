@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T21:05:00Z",
+ "updated_at": "2026-12-30T04:40:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -155,6 +155,13 @@
    "looked_at": 16,
    "added": 13,
    "note": "On-demand catch-up sweep for Dec 29 (the scheduled runs this morning and at noon could not push). Pages 1 and 2 of the saved search back to listings already in the feed. Skipped featured and sponsored cards, 64 W 108th St and 235 W 102nd St (above 90th St) and 570 Fulton St #13C (2025 glass tower). Up to 8 photos each; no gallery had a floor plan."
+  },
+  {
+   "at": "2026-12-30T04:40:00Z",
+   "source": "StreetEasy",
+   "looked_at": 10,
+   "added": 9,
+   "note": "Redo of the Dec 29 evening sweep, whose push GitHub refused. Page 1 of the saved search back to 294 Broome St #5A (already in the feed). Skipped 2 featured cards and 1 sponsored card (2715 Fulton St, Cypress Hills) and 137 W 94th St #1 (above 90th St). 311 Grove St #1 and 917 Willoughby Ave #G are single rooms with no kitchen in two-family houses. Up to 8 photos each; no floor plans."
   }
  ],
  "items": [
@@ -12075,6 +12082,553 @@
     "No sq ft stated"
    ],
    "image": "img/se-750-washington-ave-4-1.jpg"
+  },
+  {
+   "id": "se-111-dupont-st-1r",
+   "url": "https://streeteasy.com/building/111-dupont-street-brooklyn/1r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "111 Dupont Street #1R",
+   "neighborhood": "Greenpoint",
+   "rent": 3455,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-111-dupont-st-1r-1.jpg",
+    "img/se-111-dupont-st-1r-2.jpg",
+    "img/se-111-dupont-st-1r-3.jpg",
+    "img/se-111-dupont-st-1r-4.jpg",
+    "img/se-111-dupont-st-1r-5.jpg",
+    "img/se-111-dupont-st-1r-6.jpg",
+    "img/se-111-dupont-st-1r-7.jpg",
+    "img/se-111-dupont-st-1r-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Pre-war-ish small building with nice wood floors, exposed brick and decent new kitchen, but layout is a long narrow railroad with standard ceilings and modest light on the ground-floor rear; yard is leafy but scruffy."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,455 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Dupont St in north Greenpoint near Manhattan Ave: residential street of low 3-story rowhouses with some trees, quiet but close to the Manhattan Ave commercial strip and industrial edge (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenpoint."
+    }
+   },
+   "flags": [
+    "Virtually staged photos (first 2 photos are staged versions of real shots)",
+    "Available now (text says Feb 1)",
+    "Relisted (same $3,455 listed 11/7/2025, in contract 11/18/2025, off market 1/19/2026)",
+    "Railroad-style narrow layout",
+    "Ground floor rear unit",
+    "Rear yard access",
+    "Saved by 3 users"
+   ],
+   "image": "img/se-111-dupont-st-1r-1.jpg"
+  },
+  {
+   "id": "se-25-beaver-st-2r",
+   "url": "https://streeteasy.com/building/25-beaver-street-brooklyn/2r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "25 Beaver Street #2R",
+   "neighborhood": "Bushwick",
+   "rent": 2800,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 550,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-25-beaver-st-2r-1.jpg",
+    "img/se-25-beaver-st-2r-2.jpg",
+    "img/se-25-beaver-st-2r-3.jpg",
+    "img/se-25-beaver-st-2r-4.jpg",
+    "img/se-25-beaver-st-2r-5.jpg",
+    "img/se-25-beaver-st-2r-6.jpg",
+    "img/se-25-beaver-st-2r-7.jpg",
+    "img/se-25-beaver-st-2r-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Bright corner unit with many tall double-hung windows and worn wood floors, rooms look a decent size, but finishes are basic and dated, ceilings standard, and window views are of big buildings and the street rather than trees."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,800 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Beaver St by Broadway/Flushing Ave in Bushwick: short mixed-use street near the elevated J/M tracks and busy Broadway, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Available now",
+    "No fee",
+    "Corner unit, lots of windows",
+    "Real photos",
+    "Previously listed 2025 at $2,750-2,699 (price cuts, delisted 5/20/2025)",
+    "Saved by 11 users",
+    "Near elevated train (guess)"
+   ],
+   "image": "img/se-25-beaver-st-2r-1.jpg"
+  },
+  {
+   "id": "se-25-w-13th-st-2as",
+   "url": "https://streeteasy.com/building/25-west-13-street-new_york/2as",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "25 West 13th Street #2AS",
+   "neighborhood": "Greenwich Village",
+   "rent": 3995,
+   "rent_kind": "total",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 500,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-25-w-13th-st-2as-1.jpg",
+    "img/se-25-w-13th-st-2as-2.jpg",
+    "img/se-25-w-13th-st-2as-3.jpg",
+    "img/se-25-w-13th-st-2as-4.jpg",
+    "img/se-25-w-13th-st-2as-5.jpg",
+    "img/se-25-w-13th-st-2as-6.jpg",
+    "img/se-25-w-13th-st-2as-7.jpg",
+    "img/se-25-w-13th-st-2as-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Genuinely roomy studio with good wall space for bed, couch, desk and table and nice wood floors, but it's a plain postwar box with standard ceilings, a dated bath and a low-floor view of a brick rear courtyard; several photos virtually staged."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,995 total."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "West 13th St between 5th and 6th Aves: tree-lined Village side street with brownstones and mid-rise buildings, fairly quiet though a block from busy 14th St/6th Ave."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenwich Village."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Co-op sublet (board approval likely)",
+    "Available now",
+    "Total monthly price $3,995",
+    "500 sq ft stated",
+    "Doorman + elevator",
+    "Postwar 1960 building",
+    "Cats only",
+    "Move-in $8,115+ (1st month, deposit, $125 application)"
+   ],
+   "image": "img/se-25-w-13th-st-2as-1.jpg"
+  },
+  {
+   "id": "se-311-grove-st-1",
+   "url": "https://streeteasy.com/building/311-grove-street-brooklyn/1",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "311 Grove Street #1",
+   "neighborhood": "Bushwick",
+   "rent": 1800,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 170,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-311-grove-st-1-1.jpg",
+    "img/se-311-grove-st-1-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 1.5,
+     "confidence": "med",
+     "reason": "Narrow corridor-like single room with one window and no kitchen; feels like a rented room, not an apartment; only 2 composite photos."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$1,800 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Grove St near Knickerbocker Ave: residential block of low 2-3 story rowhouses, some trees, close to the busy Knickerbocker/Myrtle commercial strip (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "No kitchen (fridge + hot plate only)",
+    "Available now",
+    "Small, about 170 sq ft (guess)",
+    "Only 2 photos (collages)",
+    "1 person max",
+    "Utilities + wifi included"
+   ],
+   "image": "img/se-311-grove-st-1-1.jpg"
+  },
+  {
+   "id": "se-328-e-14th-st-29",
+   "url": "https://streeteasy.com/building/328-east-14-street-new_york/29",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "328 East 14th Street #29",
+   "neighborhood": "East Village",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 500,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-328-e-14th-st-29-1.jpg",
+    "img/se-328-e-14th-st-29-2.jpg",
+    "img/se-328-e-14th-st-29-3.jpg",
+    "img/se-328-e-14th-st-29-4.jpg",
+    "img/se-328-e-14th-st-29-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Pre-war walk-up with wood floors, big bedroom windows, radiators and a separate windowed eat-in kitchen, but ceilings look standard, finishes dated and all photos are virtually staged."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "East 14th St between 1st and 2nd Aves: wide, busy crosstown bus corridor lined with shops, few trees."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Available now",
+    "Pre-war walk-up",
+    "Separate windowed kitchen",
+    "Previously listed at $3,900 (11/2024, went into contract)",
+    "Description says 'Apt 10' but listing is #29"
+   ],
+   "image": "img/se-328-e-14th-st-29-1.jpg"
+  },
+  {
+   "id": "se-385-knickerbocker-ave-2ll",
+   "url": "https://streeteasy.com/building/385-knickerbocker-avenue-brooklyn/2ll",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "385 Knickerbocker Avenue #2LL",
+   "neighborhood": "Bushwick",
+   "rent": 2350,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "12/31/2026",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-385-knickerbocker-ave-2ll-1.jpg",
+    "img/se-385-knickerbocker-ave-2ll-2.jpg",
+    "img/se-385-knickerbocker-ave-2ll-3.jpg",
+    "img/se-385-knickerbocker-ave-2ll-4.jpg",
+    "img/se-385-knickerbocker-ave-2ll-5.jpg",
+    "img/se-385-knickerbocker-ave-2ll-6.jpg",
+    "img/se-385-knickerbocker-ave-2ll-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Warm corner studio with exposed brick, wood floors and a big bright window, but it's small and cramped (bed, couch and kitchen all in one room), standard ceilings and dated kitchen/bath; photos show the current tenant's clutter."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$2,350 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Knickerbocker Ave is Bushwick's busy commercial and nightlife strip near the M stop: shops, bars and traffic, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Tenant-occupied photos",
+    "Available 12/31/2026",
+    "$100/month utility fee (total about $2,450)",
+    "Relisted (listed at $2,200 by another broker 12/11-12/15/2025)",
+    "Small, about 400 sq ft (guess)",
+    "Dishwasher",
+    "Video tour",
+    "Saved by 10 users"
+   ],
+   "image": "img/se-385-knickerbocker-ave-2ll-1.jpg"
+  },
+  {
+   "id": "se-504-grand-st-5sa",
+   "url": "https://streeteasy.com/building/504-grand-street-new_york/005sa",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "504 Grand Street #5SA",
+   "neighborhood": "Lower East Side",
+   "rent": 3900,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 700,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-504-grand-st-5sa-1.jpg",
+    "img/se-504-grand-st-5sa-2.jpg",
+    "img/se-504-grand-st-5sa-3.jpg",
+    "img/se-504-grand-st-5sa-4.jpg",
+    "img/se-504-grand-st-5sa-5.jpg",
+    "img/se-504-grand-st-5sa-6.jpg",
+    "img/se-504-grand-st-5sa-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Real pre-war bones (1929 brick, deco entrance, lovely leafy courtyard, wood floors, trees outside the bedroom) and generous size, but ceilings look standard, kitchen and finishes dated with vinyl floor and window guards, and no living-room photo."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,900 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Grand St at the east end of the LES near the Williamsburg Bridge approach: wide street with buses and big co-op/tower complexes, though the building's internal courtyard is green and quiet (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Lower East Side."
+    }
+   },
+   "flags": [
+    "Co-op sublet (board approval likely)",
+    "Pre-war 1929 building",
+    "Real photos (phone)",
+    "Available now",
+    "Courtyard garden",
+    "Elevator + 24-hr security",
+    "Pets allowed (cats and dogs)",
+    "Move-in $7,820+ (1st month, deposit, $20 application)"
+   ],
+   "image": "img/se-504-grand-st-5sa-1.jpg"
+  },
+  {
+   "id": "se-62-bleecker-st-1",
+   "url": "https://streeteasy.com/building/62-bleecker-street-brooklyn/1",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "62 Bleecker Street #1",
+   "neighborhood": "Bushwick",
+   "rent": 2995,
+   "rent_kind": "base",
+   "net_effective": 2912,
+   "concession": "0.5 months free, 18-month lease",
+   "beds": "1 bed",
+   "sqft": 650,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-62-bleecker-st-1-1.jpg",
+    "img/se-62-bleecker-st-1-2.jpg",
+    "img/se-62-bleecker-st-1-3.jpg",
+    "img/se-62-bleecker-st-1-4.jpg",
+    "img/se-62-bleecker-st-1-5.jpg",
+    "img/se-62-bleecker-st-1-6.jpg",
+    "img/se-62-bleecker-st-1-7.jpg",
+    "img/se-62-bleecker-st-1-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Roomy layout with wall space for a couch/TV and a private patio, but it's a basement with low ceilings, exposed pipes and columns, parquet/tile floors and only two small windows; furniture looks virtually staged."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,995 asking, $2,912 net effective."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Bleecker St in Bushwick near Evergreen/Central: low 3-story sided rowhouses, residential and fairly quiet, a few street trees (guess from exterior photo)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Basement/below-ground unit, only 2 small windows",
+    "Likely virtually staged photos (not labeled)",
+    "Net effective with 0.5 month free (18-month lease)",
+    "Private backyard patio",
+    "In-unit washer/dryer",
+    "Utilities included",
+    "Available now",
+    "Low ceilings with exposed pipes"
+   ],
+   "image": "img/se-62-bleecker-st-1-1.jpg"
+  },
+  {
+   "id": "se-917-willoughby-ave-g",
+   "url": "https://streeteasy.com/building/917-willoughby-avenue-brooklyn/g",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "917 Willoughby Avenue #G",
+   "neighborhood": "Bushwick",
+   "rent": 1700,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 160,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/29/2026",
+   "first_seen": "2026-12-30T04:40:00Z",
+   "images": [
+    "img/se-917-willoughby-ave-g-1.jpg",
+    "img/se-917-willoughby-ave-g-2.jpg",
+    "img/se-917-willoughby-ave-g-3.jpg",
+    "img/se-917-willoughby-ave-g-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 1,
+     "confidence": "med",
+     "reason": "Small bare room, low ceiling, no window visible in any photo (unit 'G' looks ground/basement level), no kitchen; nothing pre-war or charming."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$1,700 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Willoughby Ave near the Myrtle-Broadway elevated J/M/Z station and Broadway commercial strip: busy, noisy, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "No kitchen (fridge + hot plate only)",
+    "Available now",
+    "Small, about 160 sq ft (guess)",
+    "No windows visible in photos despite '6 windows' claim",
+    "Possible ground/basement unit",
+    "1 person max",
+    "Utilities + wifi included",
+    "Relisted (listed 2/24/2026 at $1,650, cut to $1,600, delisted 3/3/2026)"
+   ],
+   "image": "img/se-917-willoughby-ave-g-1.jpg"
   }
  ]
 }
