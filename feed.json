@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T20:40:00Z",
+ "updated_at": "2026-12-31T02:55:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -169,6 +169,13 @@
    "looked_at": 16,
    "added": 13,
    "note": "Redo of the Dec 30 morning sweep, whose push GitHub refused, plus anything newer. Pages 1 and 2 of the saved search back to 311 Grove St #1 (already in the feed). Skipped featured and sponsored cards and 3 units at 20 Rockwell Pl (The Rocklyn, 2025 40-story tower). Up to 8 photos each, floor plans where the gallery had one."
+  },
+  {
+   "at": "2026-12-31T02:55:00Z",
+   "source": "StreetEasy",
+   "looked_at": 7,
+   "added": 2,
+   "note": "Redo of the Dec 30 evening sweep, whose push GitHub refused. Pages 1 and 2 of the saved search back to listings already in the feed. Skipped featured and sponsored cards and new glass towers: 77 Commercial St #1821S (Tower 77, 2023, 22 stories), The Rheingold #521 and three Rocklyn units (20 Rockwell Pl)."
   }
  ],
  "items": [
@@ -13399,6 +13406,127 @@
     "Small, about 375 sq ft (guess)"
    ],
    "image": "img/se-85-e-3rd-st-c1-1.jpg"
+  },
+  {
+   "id": "se-553-metropolitan-ave-3l",
+   "url": "https://streeteasy.com/building/553-metropolitan-avenue-brooklyn/3l",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "553 Metropolitan Avenue #3L",
+   "neighborhood": "Williamsburg",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-31T02:55:00Z",
+   "images": [
+    "img/se-553-metropolitan-ave-3l-1.jpg",
+    "img/se-553-metropolitan-ave-3l-2.jpg",
+    "img/se-553-metropolitan-ave-3l-3.jpg",
+    "img/se-553-metropolitan-ave-3l-4.jpg",
+    "img/se-553-metropolitan-ave-3l-5.jpg",
+    "img/se-553-metropolitan-ave-3l-6.jpg",
+    "img/se-553-metropolitan-ave-3l-7.jpg",
+    "img/se-553-metropolitan-ave-3l-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Railroad layout with real wood floors and a big eat-in kitchen, but dated oak cabinets and white appliances, ordinary ceilings, no pre-war detail; rooms are narrow."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Busy commercial stretch of Metropolitan Ave right at the Lorimer/Metropolitan station near Union Ave; lively and noisy rather than quiet and tree-lined."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Available now",
+    "Railroad layout",
+    "Walk-up, top floor (3rd)",
+    "Small-ish, about 600 sq ft (guess)",
+    "Last rented 2021 at $1,950"
+   ],
+   "image": "img/se-553-metropolitan-ave-3l-1.jpg"
+  },
+  {
+   "id": "se-85-kenmare-st-31",
+   "url": "https://streeteasy.com/building/85-kenmare-street/31",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "85 Kenmare Street #31",
+   "neighborhood": "Nolita",
+   "rent": 3895,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2026-12-31T02:55:00Z",
+   "images": [
+    "img/se-85-kenmare-st-31-1.jpg",
+    "img/se-85-kenmare-st-31-2.jpg",
+    "img/se-85-kenmare-st-31-3.jpg",
+    "img/se-85-kenmare-st-31-4.jpg",
+    "img/se-85-kenmare-st-31-5.jpg",
+    "img/se-85-kenmare-st-31-6.jpg",
+    "img/se-85-kenmare-st-31-7.jpg",
+    "img/se-85-kenmare-st-31-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Pre-war bones with wood floors and decent window light, but plain boxy rooms, ordinary ceilings, a long hallway eating space and a dated oak galley kitchen."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,895 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Kenmare St is a wide, busy crosstown feeder to the Williamsburg Bridge with heavy traffic; few street trees, though Nolita side streets are close."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Nolita."
+    }
+   },
+   "flags": [
+    "Available now",
+    "Listed as Studio but described as 1-bed",
+    "Last listed 2022 at $3,050",
+    "Small, about 450 sq ft (guess)",
+    "Possibly walk-up",
+    "Listed as a studio, but the photos show a separate bedroom"
+   ],
+   "image": "img/se-85-kenmare-st-31-1.jpg"
   }
  ]
 }
