@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T02:16:00Z",
+ "updated_at": "2027-01-01T22:25:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -190,6 +190,13 @@
    "looked_at": 560,
    "added": 6,
    "note": "On-demand sweep of the 3 groups back to the Dec 29 20:27 UTC sweep (about 560 posts loaded: lease take over 154, nycroom 196, NYC APARTMENTS FOR RENT 209), reaching posts seen then (East Village 2BR $4,800, Monitor St loft, 260 W 27th repost). Added 6: UWS 113 W 82nd 1BR, East Village E 6th 1BR, Clinton Hill 1057 Fulton 2BR, two Bushwick 2BRs and a Bushwick 1BR sublet. Left out: over the cap (Fort Greene 19 Rockwell 1BR $4,660, Williamsburg 1BR $4,495 and 2BR $4,500, Williamsburg N 9th 1BR $5,500, Chelsea alcove studio $5,200, UWS 1BR $4,150), Kips Bay 25th and 2nd 1BR $3,950, Crown Heights Empire Blvd 1BR $2,419 and a Crown Heights 2BR rental, fixed short sublets (Greenwich Village, East Village, West Village), plain broker rentals, and a Bushwick new-build 1BR takeover at $3,300 whose post link could not be found. The rest were rooms, people looking, ads and out-of-area posts. r/NYCapartments could not be read: Chrome is not allowed to open Reddit."
+  },
+  {
+   "at": "2027-01-01T22:25:00Z",
+   "source": "StreetEasy",
+   "looked_at": 23,
+   "added": 12,
+   "note": "Redo of the Jan 1 morning sweep, whose push GitHub refused, plus everything listed since the Dec 31 evening sweep. Pages 1 and 2 of the saved search back to listings already in the feed (72 Maujer St #3A). Skipped featured and sponsored cards (57 W 105th St above 90th, 1 Eagle St tower, 120 Orchard #6A and 8 Palmetto #603 repeats, Bower at 2683 Atlantic in Cypress Hills). Several listings have only 1 photo saved."
   }
  ],
  "items": [
@@ -14913,6 +14920,631 @@
    ],
    "first_seen": "2027-01-01T02:16:00Z",
    "image": "img/fb-1027-putnam-ave-2br-1.jpg"
+  },
+  {
+   "id": "se-579-meeker-ave-2f",
+   "url": "https://streeteasy.com/building/579-meeker-avenue-brooklyn/2f",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "579 Meeker Avenue #2F",
+   "neighborhood": "Greenpoint",
+   "rent": 2900,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-579-meeker-ave-2f-1.jpg",
+    "img/se-579-meeker-ave-2f-2.jpg",
+    "img/se-579-meeker-ave-2f-3.jpg",
+    "img/se-579-meeker-ave-2f-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Real photos of a long, bright south-facing 1928 living room with two windows, wood floors and a big oak kitchen; plain finishes, no moldings."
+    },
+    "price": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "$2,900 asking."
+    },
+    "block": {
+     "score": 1.5,
+     "confidence": "med",
+     "reason": "Meeker Ave here runs under the elevated BQE: loud and wide, few trees."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenpoint."
+    }
+   },
+   "flags": [
+    "Block under the BQE",
+    "Rented Jan 2026 at $2,600",
+    "No pets"
+   ],
+   "image": "img/se-579-meeker-ave-2f-1.jpg"
+  },
+  {
+   "id": "se-130-w-71st-st-10",
+   "url": "https://streeteasy.com/building/130-west-71-street-new_york/rental/5201028",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "130 West 71st Street #10",
+   "neighborhood": "Lincoln Square",
+   "rent": 3750,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 350,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-130-w-71st-st-10-1.jpg",
+    "img/se-130-w-71st-st-10-2.jpg",
+    "img/se-130-w-71st-st-10-3.jpg",
+    "img/se-130-w-71st-st-10-4.jpg",
+    "img/se-130-w-71st-st-10-5.jpg",
+    "img/se-130-w-71st-st-10-6.jpg",
+    "img/se-130-w-71st-st-10-7.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Top floor of a 1910 brownstone walk-up: exposed brick, beamed ceiling, south windows over a leafy rear garden; but small, about 350 sq ft per the floor plan."
+    },
+    "price": {
+     "score": 2,
+     "confidence": "high",
+     "reason": "$3,750 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "W 71st between Columbus and Broadway: brownstone block with street trees, a short walk to the 72nd St 1/2/3."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Lincoln Square."
+    }
+   },
+   "flags": [
+    "Small: living room 15x9, bedroom 12x8 per plan",
+    "Co-op sublet (board approval likely)",
+    "4th-floor walk-up"
+   ],
+   "image": "img/se-130-w-71st-st-10-1.jpg"
+  },
+  {
+   "id": "se-901-willoughby-ave-1e",
+   "url": "https://streeteasy.com/building/901-willoughby-avenue-brooklyn/1e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "901 Willoughby Avenue #1E",
+   "neighborhood": "Bushwick",
+   "rent": 3499,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-901-willoughby-ave-1e-1.jpg",
+    "img/se-901-willoughby-ave-1e-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Plain white gut renovation in an 1899 house: new kitchen, light oak floors, small windows, no character; a backyard shows in the gallery."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,499 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Willoughby Ave two blocks from the elevated J/M/Z at Myrtle-Broadway; busy corner area."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Relisted (was listed in July 2026)",
+    "Heat and hot water included"
+   ],
+   "image": "img/se-901-willoughby-ave-1e-1.jpg"
+  },
+  {
+   "id": "se-217-e-4th-st-1a",
+   "url": "https://streeteasy.com/building/217-east-4-street-new_york/1a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "217 East 4th Street #1A",
+   "neighborhood": "East Village",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "2/1/2027",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-217-e-4th-st-1a-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Ground-floor lofted studio in a 1900 walk-up: narrow room, one barred street window, renovated kitchen and bath."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "E 4th St between Avenues A and B: tenement block with some street trees."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Ground floor",
+    "Rented Aug 2024 at $2,650",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-217-e-4th-st-1a-1.jpg"
+  },
+  {
+   "id": "se-98-riverside-dr-1e",
+   "url": "https://streeteasy.com/building/98-riverside-drive-new_york/1e",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "98 Riverside Drive #1E",
+   "neighborhood": "Upper West Side",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-98-riverside-dr-1e-1.jpg",
+    "img/se-98-riverside-dr-1e-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "1929 doorman building with beamed ceiling, moldings and a separate kitchen, about 400 sq ft per plan; first floor with windows onto a light well, photos virtually staged."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Riverside Drive at 82nd St, beside Riverside Park; the unit itself faces inward."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Virtually staged photos",
+    "Low floor, window faces a light well",
+    "Rented 2021 at $2,150"
+   ],
+   "image": "img/se-98-riverside-dr-1e-1.jpg"
+  },
+  {
+   "id": "se-658-carroll-st-3c",
+   "url": "https://streeteasy.com/building/658-carroll-street-brooklyn/3c",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "658 Carroll Street #3C",
+   "neighborhood": "Park Slope",
+   "rent": 3499,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "1/15/2027",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-658-carroll-st-3c-1.jpg",
+    "img/se-658-carroll-st-3c-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Real photos: 1920 walk-up 1BR with exposed brick, a decorative fireplace and wood floors; compact living room with the kitchen along one wall."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,499 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "Carroll St in North Slope near 5th Ave: brownstone side street with trees."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Park Slope."
+    }
+   },
+   "flags": [
+    "Heat and hot water included",
+    "Rented Feb 2026 at the same price"
+   ],
+   "image": "img/se-658-carroll-st-3c-1.jpg"
+  },
+  {
+   "id": "se-100-guernsey-st-2",
+   "url": "https://streeteasy.com/building/100-guernsey-street-brooklyn/2",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "100 Guernsey Street #2",
+   "neighborhood": "Greenpoint",
+   "rent": 3995,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-100-guernsey-st-2-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Renovated 1901 two-family floor with 11 ft ceilings and large sunny windows, central air and in-unit laundry."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,995 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "Guernsey St by McCarren Park: quiet, tree-lined rowhouse block."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Greenpoint."
+    }
+   },
+   "flags": [
+    "Rented Jan 2025 at $3,850",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-100-guernsey-st-2-1.jpg"
+  },
+  {
+   "id": "se-53-withers-st-1r",
+   "url": "https://streeteasy.com/building/53-withers-street-brooklyn/1r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "53 Withers Street #1R",
+   "neighborhood": "Williamsburg",
+   "rent": 3250,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-53-withers-st-1r-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "1928 walk-up 1BR; the cover photo shows a narrow galley kitchen running into the living room, basic finishes."
+    },
+    "price": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "$3,250 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Withers St near Union Ave, a block from the BQE trench (guess)."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Listed Jul 2026, went into contract, then came off",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-53-withers-st-1r-1.jpg"
+  },
+  {
+   "id": "se-1578-dekalb-ave-1lr",
+   "url": "https://streeteasy.com/building/1578-dekalb-avenue-brooklyn/1lr",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1578 Dekalb Avenue #1LR",
+   "neighborhood": "Bushwick",
+   "rent": 3795,
+   "rent_kind": "base",
+   "net_effective": 3416,
+   "concession": "1 month free on a 10-month lease",
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-1578-dekalb-ave-1lr-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Renovated 1901 three-family duplex with exposed brick, new kitchen, in-unit laundry, central air and backyard access; lower level likely below grade."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,416 net effective ($3,795 base)."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "DeKalb Ave by the DeKalb L stop: busy avenue with shops."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Duplex with lower level",
+    "Shown as rented Dec 2, 2026, relisted Jan 1",
+    "10-month lease",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-1578-dekalb-ave-1lr-1.jpg"
+  },
+  {
+   "id": "se-338-evergreen-ave-534",
+   "url": "https://streeteasy.com/building/338-evergreen-avenue-brooklyn/534",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "338 Evergreen Avenue #534",
+   "neighborhood": "Bushwick",
+   "rent": 3300,
+   "rent_kind": "base",
+   "net_effective": 3163,
+   "concession": "1 month free on a 24-month lease",
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-338-evergreen-ave-534-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "2019 168-unit amenity building; narrow living room with a balcony door, photos look virtually staged."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,163 net effective ($3,300 base)."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Evergreen Ave near the Kosciuszko St J: mixed block, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New building (2019)",
+    "Possibly virtually staged photos",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-338-evergreen-ave-534-1.jpg"
+  },
+  {
+   "id": "se-42-palmetto-st-2b",
+   "url": "https://streeteasy.com/building/42-palmetto-street-brooklyn/2b",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "42 Palmetto Street #2B",
+   "neighborhood": "Bushwick",
+   "rent": 3200,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "1/31/2027",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-42-palmetto-st-2b-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "Duplex with a large lower level in a 1921 building: gray vinyl plank floors, low natural light downstairs; in-unit laundry and central air."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,200 asking."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Palmetto St near Broadway and the elevated J/Z at Gates Ave (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Duplex with lower level",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-42-palmetto-st-2b-1.jpg"
+  },
+  {
+   "id": "se-310-w-87th-st-1n",
+   "url": "https://streeteasy.com/building/312-west-87-street-new_york/1n",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "310 West 87th Street #1N",
+   "neighborhood": "Upper West Side",
+   "rent": 3950,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "1/4/2027",
+   "listed_on": "1/1/2027",
+   "first_seen": "2027-01-01T22:25:00Z",
+   "images": [
+    "img/se-310-w-87th-st-1n-1.jpg",
+    "img/se-310-w-87th-st-1n-2.jpg",
+    "img/se-310-w-87th-st-1n-3.jpg",
+    "img/se-310-w-87th-st-1n-4.jpg",
+    "img/se-310-w-87th-st-1n-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Ground floor of a 1900 townhouse with a large private backyard; rooms are small, narrow windows, plain finishes."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,950 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "W 87th between West End Ave and Riverside Dr: quiet tree-lined townhouse block."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Ground floor",
+    "Private backyard",
+    "No broker fee",
+    "In-person showings only"
+   ],
+   "image": "img/se-310-w-87th-st-1n-1.jpg"
   }
  ]
 }
