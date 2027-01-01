@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T02:55:00Z",
+ "updated_at": "2027-01-01T01:55:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -176,6 +176,13 @@
    "looked_at": 7,
    "added": 2,
    "note": "Redo of the Dec 30 evening sweep, whose push GitHub refused. Pages 1 and 2 of the saved search back to listings already in the feed. Skipped featured and sponsored cards and new glass towers: 77 Commercial St #1821S (Tower 77, 2023, 22 stories), The Rheingold #521 and three Rocklyn units (20 Rockwell Pl)."
+  },
+  {
+   "at": "2027-01-01T01:55:00Z",
+   "source": "StreetEasy",
+   "looked_at": 27,
+   "added": 19,
+   "note": "Redo of the Dec 31 morning sweep, whose push GitHub refused, plus everything else listed since the Dec 30 evening sweep. Pages 1 to 4 of the saved search back to listings already in the feed. Skipped featured and sponsored cards, new glass towers (The Rheingold #755 and #521, Tower 77 #1821S and #1928S, three Rocklyn units) and 654 Amsterdam Ave #3A (above 90th St). Later listings in this batch have only 1 or 2 photos."
   }
  ],
  "items": [
@@ -13527,6 +13534,1050 @@
     "Listed as a studio, but the photos show a separate bedroom"
    ],
    "image": "img/se-85-kenmare-st-31-1.jpg"
+  },
+  {
+   "id": "se-1504-8th-ave-3b",
+   "url": "https://streeteasy.com/building/1504-8-avenue-brooklyn/3b",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "1504 Eighth Avenue #3B",
+   "neighborhood": "Park Slope",
+   "rent": 3500,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 550,
+   "sqft_is_guess": true,
+   "available": "1/15/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-1504-8th-ave-3b-1.jpg",
+    "img/se-1504-8th-ave-3b-2.jpg",
+    "img/se-1504-8th-ave-3b-3.jpg",
+    "img/se-1504-8th-ave-3b-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Pre-war charm with exposed brick, mantel, high ceilings and wood floors and a living room big enough for sofa plus dining table; bedroom is narrow and bath dated."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,500 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "8th Ave near 15th St by Prospect Park: tree-lined residential stretch of brownstones and low walk-ups, quiet for an avenue."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Park Slope."
+    }
+   },
+   "flags": [
+    "Pre-war",
+    "Exposed brick and mantel",
+    "Walk-up, 3rd floor",
+    "Photos look old and tenant-furnished (likely from a prior listing)",
+    "Available 1/15/2027"
+   ],
+   "image": "img/se-1504-8th-ave-3b-1.jpg"
+  },
+  {
+   "id": "se-166-w-75th-st-808",
+   "url": "https://streeteasy.com/building/the-amstrdm/808",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "166 West 75th Street #808",
+   "neighborhood": "Upper West Side",
+   "rent": 3050,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 300,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-166-w-75th-st-808-1.jpg",
+    "img/se-166-w-75th-st-808-2.jpg",
+    "img/se-166-w-75th-st-808-3.jpg",
+    "img/se-166-w-75th-st-808-4.jpg",
+    "img/se-166-w-75th-st-808-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Small former-hotel studio with one window, a low soffit/beam and through-wall AC; staged-looking photos show a clean white reno but little pre-war character or room for a separate living area."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,050 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "W 75th St near Amsterdam Ave: mostly pre-war mid-rises and brownstones with trees, but close to Amsterdam/Broadway bustle and the Beacon (guess)."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Possibly virtually staged / AI-enhanced photos (listing disclaimer says so)",
+    "Available now",
+    "Small, about 300 sq ft (guess)",
+    "Former hotel conversion",
+    "Doorman, gym"
+   ],
+   "image": "img/se-166-w-75th-st-808-1.jpg"
+  },
+  {
+   "id": "se-17-monitor-st-4k",
+   "url": "https://streeteasy.com/building/17-monitor-street-brooklyn/4k",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "17 Monitor Street #4K",
+   "neighborhood": "Williamsburg",
+   "rent": 3597,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "2/2/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-17-monitor-st-4k-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Loft bones with huge factory windows and high ceilings, lots of light and a real living area; finishes are newer/plain and the view is of low industrial roofs and a new tower."
+    },
+    "price": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "$3,597 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Monitor St near Meeker Ave/BQE: industrial-residential mix near the expressway, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Loft conversion (1906)",
+    "Oversized windows",
+    "Elevator building",
+    "Furnished-looking staging",
+    "Available 2/2/2027",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-17-monitor-st-4k-1.jpg"
+  },
+  {
+   "id": "se-172-noll-st-4",
+   "url": "https://streeteasy.com/building/172-noll-street-brooklyn/4",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "172 Noll Street #4",
+   "neighborhood": "Bushwick",
+   "rent": 3950,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 750,
+   "sqft_is_guess": true,
+   "available": "12/1/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-172-noll-st-4-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Generic new-construction box (white walls, laminate-type floors, small windows per thumbnails); no pre-war character."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,950 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Noll St near Morgan Ave: East Williamsburg/Bushwick industrial edge with new mid-rise infill, nightlife nearby, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction",
+    "Building data mismatch",
+    "Available date 12/1/2027 looks like a typo",
+    "Only 1 photo saved (building exterior)"
+   ],
+   "image": "img/se-172-noll-st-4-1.jpg"
+  },
+  {
+   "id": "se-184-avenue-a-1r",
+   "url": "https://streeteasy.com/building/184-avenue-a-new_york/1r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "184 Avenue A #1R",
+   "neighborhood": "East Village",
+   "rent": 2850,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 350,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-184-avenue-a-1r-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Plain, small first-floor rear studio; old wood floors are the only charm. Light likely limited."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,850 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Avenue A by Tompkins Square: lively East Village strip, lots of bars and restaurants, can be loud at night (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village."
+    }
+   },
+   "flags": [
+    "Ground/first floor rear",
+    "Thin listing (two-word description)",
+    "Past rent much higher",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-184-avenue-a-1r-1.jpg"
+  },
+  {
+   "id": "se-212-w-16th-st-2r",
+   "url": "https://streeteasy.com/building/212-west-16-street-new_york/2r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "212 West 16th Street #2R",
+   "neighborhood": "Chelsea",
+   "rent": 2895,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-212-w-16th-st-2r-1.jpg",
+    "img/se-212-w-16th-st-2r-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3.5,
+     "confidence": "med",
+     "reason": "Classic Chelsea walk-up charm: fireplace mantel, exposed brick, oak floors, separate kitchen, quiet rear exposure with decent light."
+    },
+    "price": {
+     "score": 4.0,
+     "confidence": "high",
+     "reason": "$2,895 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "Quiet side street of old row buildings off 7th Ave by the 14th St 1/2/3/A/C/E/L/F/M hub; very central."
+    },
+    "neighborhood": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "Chelsea."
+    }
+   },
+   "flags": [
+    "Pre-war walk-up (1890)",
+    "Decorative fireplace",
+    "Exposed brick",
+    "Separate kitchen",
+    "Windowed bath",
+    "Rear unit, quiet",
+    "Well below Chelsea median",
+    "Open house Jan 3"
+   ],
+   "image": "img/se-212-w-16th-st-2r-1.jpg"
+  },
+  {
+   "id": "se-296-harman-st-1l",
+   "url": "https://streeteasy.com/building/296-harman-street-brooklyn/1l",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "296 Harman Street #1L",
+   "neighborhood": "Bushwick",
+   "rent": 3200,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 800,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-296-harman-st-1l-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Long, narrow first-floor railroad with light only at the ends; plain white walls and basic finishes, though wood floors and lots of square footage."
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,200 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Harman St off Knickerbocker Ave: rows of 3-story vinyl/brick walk-ups, some trees, next to the elevated M and the Knickerbocker shopping strip (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "First floor",
+    "Railroad layout (likely)",
+    "Available now",
+    "Was in contract in Nov 2026 and fell through",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-296-harman-st-1l-1.jpg"
+  },
+  {
+   "id": "se-301-covert-st-3e",
+   "url": "https://streeteasy.com/building/301-covert-street-brooklyn/rental/5229001",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "301 Covert Street #3E",
+   "neighborhood": "Bushwick",
+   "rent": 3250,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 759,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-301-covert-st-3e-1.jpg",
+    "img/se-301-covert-st-3e-2.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Bright, well-kept modern condo unit with a balcony over leafy yards and a W/D; railroad-like long layout."
+    },
+    "price": {
+     "score": 3.0,
+     "confidence": "high",
+     "reason": "$3,250 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Covert St between Knickerbocker and Irving area: residential Bushwick row-house block, some trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Condo rental",
+    "In-unit W/D",
+    "Balcony",
+    "Double exposure",
+    "No pets",
+    "Floor plan saved"
+   ],
+   "image": "img/se-301-covert-st-3e-1.jpg"
+  },
+  {
+   "id": "se-338-evergreen-ave-533",
+   "url": "https://streeteasy.com/building/338-evergreen-avenue-brooklyn/533",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "338 Evergreen Avenue #533",
+   "neighborhood": "Bushwick",
+   "rent": 3300,
+   "rent_kind": "base",
+   "net_effective": 3163,
+   "concession": "1 month free on a 24-month lease",
+   "beds": "1 bed",
+   "sqft": 904,
+   "sqft_is_guess": false,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-338-evergreen-ave-533-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Lots of space and a big terrace with open low-rise views; modern amenity-building finishes, photos heavily staged."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,300 asking, $3,163 net effective."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Evergreen Ave near Kosciusko/Broadway: mixed industrial-residential Bushwick, some noise from the J (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Private terrace",
+    "904 sq ft",
+    "Central air",
+    "1 month free / 24-month lease",
+    "Amenity building",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-338-evergreen-ave-533-1.jpg"
+  },
+  {
+   "id": "se-374-7th-st-1b",
+   "url": "https://streeteasy.com/building/374-7-street-brooklyn/1b",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "374 7th Street #1B",
+   "neighborhood": "Park Slope",
+   "rent": 2750,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 400,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-374-7th-st-1b-1.jpg",
+    "img/se-374-7th-st-1b-2.jpg",
+    "img/se-374-7th-st-1b-3.jpg",
+    "img/se-374-7th-st-1b-4.jpg",
+    "img/se-374-7th-st-1b-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Garden-level bowling-alley studio: good wood floors and yard access, but low-ish ceilings, one light source at the back and little pre-war detail; layout fits a bed and sofa in a line."
+    },
+    "price": {
+     "score": 4.5,
+     "confidence": "high",
+     "reason": "$2,750 asking."
+    },
+    "block": {
+     "score": 4,
+     "confidence": "med",
+     "reason": "7th St between 5th and 6th Ave in Park Slope: narrow, tree-lined side street of brownstones and low walk-ups."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Park Slope."
+    }
+   },
+   "flags": [
+    "Garden level / possibly below grade",
+    "Shared yard",
+    "Utilities included (gas, electric, heat, hot water)",
+    "Available 2/1/2027",
+    "Small, about 400 sq ft (guess)"
+   ],
+   "image": "img/se-374-7th-st-1b-1.jpg"
+  },
+  {
+   "id": "se-50-w-77th-st-7c",
+   "url": "https://streeteasy.com/building/parc-77/07c",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "50 West 77th Street #7C",
+   "neighborhood": "Upper West Side",
+   "rent": 3900,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "Studio",
+   "sqft": 440,
+   "sqft_is_guess": false,
+   "available": "1/26/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-50-w-77th-st-7c-1.jpg",
+    "img/se-50-w-77th-st-7c-2.jpg",
+    "img/se-50-w-77th-st-7c-3.jpg",
+    "img/se-50-w-77th-st-7c-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Pre-war building and a nicely square 18x15 room with a separate kitchen gives real space for bed, couch and desk, but unit photos are generic building marketing shots (cherry kitchen) so the actual room is unseen."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,900 asking."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "W 77th between Columbus and CPW, facing the Natural History Museum park: wide tree-lined prestigious block of pre-war buildings."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side."
+    }
+   },
+   "flags": [
+    "Pre-war",
+    "Doorman/elevator",
+    "Generic building photos, no real unit photos",
+    "Fees push gross to about $3,970-3,990 plus electric",
+    "Available 1/26/2027"
+   ],
+   "image": "img/se-50-w-77th-st-7c-1.jpg"
+  },
+  {
+   "id": "se-640-carroll-st-4d",
+   "url": "https://streeteasy.com/building/640-carroll-street-brooklyn/4d",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "640 Carroll Street #4D",
+   "neighborhood": "Park Slope",
+   "rent": 2465,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 500,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/30/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-640-carroll-st-4d-1.jpg",
+    "img/se-640-carroll-st-4d-2.jpg",
+    "img/se-640-carroll-st-4d-3.jpg",
+    "img/se-640-carroll-st-4d-4.jpg",
+    "img/se-640-carroll-st-4d-5.jpg",
+    "img/se-640-carroll-st-4d-6.jpg",
+    "img/se-640-carroll-st-4d-7.jpg",
+    "img/se-640-carroll-st-4d-8.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Bright top-floor gut reno with wood floors and two-window rooms, but plain white box with no pre-war detail, modest room sizes and a compact dark-cabinet kitchen."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$2,465 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "Carroll St in the north Slope near 5th Ave: low brick row buildings and some trees, a bit close to 4th/5th Ave traffic (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Park Slope."
+    }
+   },
+   "flags": [
+    "Available now",
+    "Well below market (~$1,450 under Park Slope 1BR median $3,919)",
+    "Gut renovated",
+    "Top floor walk-up",
+    "Cats only"
+   ],
+   "image": "img/se-640-carroll-st-4d-1.jpg"
+  },
+  {
+   "id": "se-668-bushwick-ave-302",
+   "url": "https://streeteasy.com/building/668-bushwick-avenue-brooklyn/302",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "668 Bushwick Avenue #302",
+   "neighborhood": "Bushwick",
+   "rent": 3800,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 800,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-668-bushwick-ave-302-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "New construction with concrete ceilings, big French-door windows and a balcony; bright but generic, and the bedroom photo is clearly virtually staged."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,800 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Bushwick Ave near Myrtle/Broadway: wide busy avenue a couple of blocks from the elevated J/M/Z, mixed new infill (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction",
+    "Virtually staged photos",
+    "Private balcony",
+    "No broker fee",
+    "Available now",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-668-bushwick-ave-302-1.jpg"
+  },
+  {
+   "id": "se-72-maujer-st-3a",
+   "url": "https://streeteasy.com/building/72-maujer-street-brooklyn/3a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "72 Maujer Street #3A",
+   "neighborhood": "Williamsburg",
+   "rent": 3695,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 600,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-72-maujer-st-3a-1.jpg",
+    "img/se-72-maujer-st-3a-2.jpg",
+    "img/se-72-maujer-st-3a-3.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Corner top floor with windows on two sides and tree views, decent size with room for couch and table; finishes are generic flip-style reno (dark floors, brick accent, soffit lights) rather than pre-war character."
+    },
+    "price": {
+     "score": 2.0,
+     "confidence": "high",
+     "reason": "$3,695 asking."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Maujer St in East Williamsburg near Grand St/Lorimer: low walk-ups with some trees, mixed with light industrial and busy Grand St one block over (guess)."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Top floor corner",
+    "Walk-up",
+    "Renovated",
+    "Available 2/1/2027",
+    "Only 3 of 17 photos saved"
+   ],
+   "image": "img/se-72-maujer-st-3a-1.jpg"
+  },
+  {
+   "id": "se-8-palmetto-st-405",
+   "url": "https://streeteasy.com/building/8-palmetto-street-brooklyn/405",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "8 Palmetto Street #405",
+   "neighborhood": "Bushwick",
+   "rent": 3218,
+   "rent_kind": "base",
+   "net_effective": 2069,
+   "concession": "5 months free on a 14-month lease",
+   "beds": "Studio",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-8-palmetto-st-405-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Clean, bright new-build studio with a decent kitchen but generic finishes and no character."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$3,218 asking, $2,069 net effective."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Palmetto St near Broadway/Gates under the J/Z el: busy, noisy, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction (2023)",
+    "5 months free",
+    "Net effective $2,069",
+    "Elevator building",
+    "Pets allowed",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-8-palmetto-st-405-1.jpg"
+  },
+  {
+   "id": "se-8-palmetto-st-616",
+   "url": "https://streeteasy.com/building/8-palmetto-street-brooklyn/616",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "8 Palmetto Street #616",
+   "neighborhood": "Bushwick",
+   "rent": 3218,
+   "rent_kind": "base",
+   "net_effective": 2069,
+   "concession": "5 months free on a 14-month lease",
+   "beds": "Studio",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-8-palmetto-st-616-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Bright, clean new-build studio, virtually/heavily staged; generic finishes."
+    },
+    "price": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "$3,218 asking, $2,069 net effective."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Palmetto St near Broadway/Gates under the J/Z el: busy, noisy, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "New construction (2023)",
+    "5 months free",
+    "Net effective $2,069",
+    "Elevator building",
+    "Pets allowed",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-8-palmetto-st-616-1.jpg"
+  },
+  {
+   "id": "se-84-state-st-3r",
+   "url": "https://streeteasy.com/building/84-state-street-brooklyn/3r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "84 State Street #3R",
+   "neighborhood": "Brooklyn Heights",
+   "rent": 3995,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 450,
+   "sqft_is_guess": true,
+   "available": "2/1/2027",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-84-state-st-3r-1.jpg",
+    "img/se-84-state-st-3r-2.jpg",
+    "img/se-84-state-st-3r-3.jpg",
+    "img/se-84-state-st-3r-4.jpg",
+    "img/se-84-state-st-3r-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "Pretty designer reno with oak floors and big black-framed windows, but rooms look small, the kitchen is a wall in the living room and photos look virtually staged/rendered; little original detail left."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,995 asking."
+    },
+    "block": {
+     "score": 3.5,
+     "confidence": "low",
+     "reason": "State St near Court/Boerum Pl: brownstone stretch but at the Downtown Brooklyn edge with towers visible from the window (guess)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "Brooklyn Heights."
+    }
+   },
+   "flags": [
+    "Virtually staged or rendered photos (likely)",
+    "Gut renovated",
+    "In-unit washer/dryer",
+    "Available 2/1/2027",
+    "Small, about 450 sq ft (guess)"
+   ],
+   "image": "img/se-84-state-st-3r-1.jpg"
+  },
+  {
+   "id": "se-848-bushwick-ave-2r",
+   "url": "https://streeteasy.com/building/848-bushwick-avenue-brooklyn/2r",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "848 Bushwick Avenue #2R",
+   "neighborhood": "Bushwick",
+   "rent": 3100,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": 750,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-848-bushwick-ave-2r-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Long railroad living room with a full exposed-brick wall, chandelier and good wood floors; narrow, light only at the ends; some pre-war charm (fireplace)."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,100 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Bushwick Ave at Kosciusko: wide avenue with the elevated J on Broadway a block away; some old mansions and trees but busy (guess)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick."
+    }
+   },
+   "flags": [
+    "Pre-war details (exposed brick, fireplace)",
+    "Railroad layout (likely)",
+    "Walk-up",
+    "Only 1 photo saved",
+    "Available date conflict (now vs Feb 1)"
+   ],
+   "image": "img/se-848-bushwick-ave-2r-1.jpg"
+  },
+  {
+   "id": "se-96-moore-st-1a",
+   "url": "https://streeteasy.com/building/96-moore-street-brooklyn/1a",
+   "source": {
+    "type": "streeteasy",
+    "name": "StreetEasy"
+   },
+   "title": "96 Moore Street #1A",
+   "neighborhood": "Williamsburg",
+   "rent": 4033,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": 700,
+   "sqft_is_guess": true,
+   "available": "Available now",
+   "listed_on": "12/31/2026",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "images": [
+    "img/se-96-moore-st-1a-1.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Clean new-construction duplex with light oak floors and a glass door to a big private yard; staged-looking photos, no pre-war character, likely lower/garden level."
+    },
+    "price": {
+     "score": 1,
+     "confidence": "high",
+     "reason": "$4,033 asking."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "Moore St in East Williamsburg near Flushing Ave/Bushwick Ave: mix of new infill, warehouses and public housing nearby, few trees (guess)."
+    },
+    "neighborhood": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "Williamsburg."
+    }
+   },
+   "flags": [
+    "Duplex",
+    "Private backyard",
+    "New construction (described as newer building)",
+    "Possibly virtually staged photos",
+    "Price cut from $4,400",
+    "Only 1 photo saved"
+   ],
+   "image": "img/se-96-moore-st-1a-1.jpg"
   }
  ]
 }
