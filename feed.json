@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T01:55:00Z",
+ "updated_at": "2027-01-01T02:16:00Z",
  "sweeps": [
   {
    "at": "2026-12-24T10:15:00Z",
@@ -183,6 +183,13 @@
    "looked_at": 27,
    "added": 19,
    "note": "Redo of the Dec 31 morning sweep, whose push GitHub refused, plus everything else listed since the Dec 30 evening sweep. Pages 1 to 4 of the saved search back to listings already in the feed. Skipped featured and sponsored cards, new glass towers (The Rheingold #755 and #521, Tower 77 #1821S and #1928S, three Rocklyn units) and 654 Amsterdam Ave #3A (above 90th St). Later listings in this batch have only 1 or 2 photos."
+  },
+  {
+   "at": "2027-01-01T02:16:00Z",
+   "source": "Facebook",
+   "looked_at": 560,
+   "added": 6,
+   "note": "On-demand sweep of the 3 groups back to the Dec 29 20:27 UTC sweep (about 560 posts loaded: lease take over 154, nycroom 196, NYC APARTMENTS FOR RENT 209), reaching posts seen then (East Village 2BR $4,800, Monitor St loft, 260 W 27th repost). Added 6: UWS 113 W 82nd 1BR, East Village E 6th 1BR, Clinton Hill 1057 Fulton 2BR, two Bushwick 2BRs and a Bushwick 1BR sublet. Left out: over the cap (Fort Greene 19 Rockwell 1BR $4,660, Williamsburg 1BR $4,495 and 2BR $4,500, Williamsburg N 9th 1BR $5,500, Chelsea alcove studio $5,200, UWS 1BR $4,150), Kips Bay 25th and 2nd 1BR $3,950, Crown Heights Empire Blvd 1BR $2,419 and a Crown Heights 2BR rental, fixed short sublets (Greenwich Village, East Village, West Village), plain broker rentals, and a Bushwick new-build 1BR takeover at $3,300 whose post link could not be found. The rest were rooms, people looking, ads and out-of-area posts. r/NYCapartments could not be read: Chrome is not allowed to open Reddit."
   }
  ],
  "items": [
@@ -14578,6 +14585,334 @@
     "Only 1 photo saved"
    ],
    "image": "img/se-96-moore-st-1a-1.jpg"
+  },
+  {
+   "id": "fb-113-w-82nd-st-2f",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3308293882702067/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "113 W 82nd St #2F, prewar brownstone 1BR, lease takeover",
+   "neighborhood": "Upper West Side",
+   "rent": 3400,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Feb 1, 2027",
+   "listed_on": "12/31/2026",
+   "images": [
+    "img/fb-113-w-82nd-st-2f-1.jpg",
+    "img/fb-113-w-82nd-st-2f-2.jpg",
+    "img/fb-113-w-82nd-st-2f-3.jpg",
+    "img/fb-113-w-82nd-st-2f-4.jpg",
+    "img/fb-113-w-82nd-st-2f-5.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "Real photos: 1900 brownstone second floor with high ceilings, wood floors, working-look fireplace with white brick, built-in shelves and large street-facing windows; separate bedroom. Rooms look narrow, size not stated."
+    },
+    "price": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "$3,400 asking rent."
+    },
+    "block": {
+     "score": 4.5,
+     "confidence": "med",
+     "reason": "W 82nd between Columbus and Amsterdam: a tree-lined brownstone block a block from Central Park; the gallery's street photo shows trees and rowhouses."
+    },
+    "neighborhood": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "Upper West Side: tier 3."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Tenants moving out; landlord approval likely needed",
+    "Older listing photos of the empty unit included in the gallery",
+    "28 comments within a day, expect competition"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": "img/fb-113-w-82nd-st-2f-1.jpg"
+  },
+  {
+   "id": "fb-e-6th-st-1st-2nd-ave-1br",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3307802582751197/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "E 6th St (1st to 2nd Ave) 1BR walk-up, lease takeover",
+   "neighborhood": "East Village",
+   "rent": 3300,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Feb 1, 2027 or later; lease ends May 31, 2028 with option to extend",
+   "listed_on": "12/30/2026",
+   "images": [],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "No photos. Third-floor walk-up 1BR with two closets, no dishwasher and no laundry in the building; likely an East Village tenement."
+    },
+    "price": {
+     "score": 3,
+     "confidence": "high",
+     "reason": "$3,300 asking rent."
+    },
+    "block": {
+     "score": 3,
+     "confidence": "low",
+     "reason": "E 6th St between 1st and 2nd Ave is a tenement block known for its row of Indian restaurants; lively, some trees (from knowledge of the street)."
+    },
+    "neighborhood": {
+     "score": 5,
+     "confidence": "high",
+     "reason": "East Village: tier 5."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Long lease, to May 31, 2028",
+    "No photos; poster offers a video tour",
+    "Many interested comments"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": null
+  },
+  {
+   "id": "fb-1057-fulton-st-2br",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3308361576028631/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "1057 Fulton St 2BR, lease takeover from Jan 1",
+   "neighborhood": "Clinton Hill",
+   "rent": 4000,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Jan 1, 2027",
+   "listed_on": "12/31/2026",
+   "images": [
+    "img/fb-1057-fulton-st-2br-1.jpg",
+    "img/fb-1057-fulton-st-2br-2.jpg",
+    "img/fb-1057-fulton-st-2br-3.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Renovated unit with exposed brick, a tall window, in-unit washer/dryer and dishwasher; small rooms and a compact kitchen, no pre-war detail."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$4,000 for the whole apartment."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "On Fulton St near Franklin Ave: a busy commercial avenue with the C train below."
+    },
+    "neighborhood": {
+     "score": 4.5,
+     "confidence": "high",
+     "reason": "Clinton Hill: tier 4.5."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Move-in Jan 1, very soon",
+    "Some photos are screenshots of another person's post",
+    "Near the $4,100 cap"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": "img/fb-1057-fulton-st-2br-1.jpg"
+  },
+  {
+   "id": "fb-bushwick-central-ave-2br-duplex",
+   "url": "https://www.facebook.com/groups/368966036634881/posts/3307603066104482/",
+   "source": {
+    "type": "facebook",
+    "name": "lease take over",
+    "group_url": "https://www.facebook.com/groups/368966036634881"
+   },
+   "title": "Bushwick 2BR duplex off Central Ave, lease takeover",
+   "neighborhood": "Bushwick",
+   "rent": 3900,
+   "rent_kind": "total",
+   "net_effective": null,
+   "concession": null,
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Jan 1, 2027 (earlier possible); lease ends Jul 31, 2027 with option to renew",
+   "listed_on": "12/30/2026",
+   "images": [
+    "img/fb-bushwick-central-ave-2br-duplex-1.jpg",
+    "img/fb-bushwick-central-ave-2br-duplex-2.jpg",
+    "img/fb-bushwick-central-ave-2br-duplex-3.jpg",
+    "img/fb-bushwick-central-ave-2br-duplex-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2,
+     "confidence": "med",
+     "reason": "New-build duplex: main floor with open kitchen and one window wall, plus a big basement living room; in-unit laundry and dishwasher, no pre-war character."
+    },
+    "price": {
+     "score": 1.5,
+     "confidence": "high",
+     "reason": "$3,900 total."
+    },
+    "block": {
+     "score": 2,
+     "confidence": "low",
+     "reason": "Off Central Ave near Kosciusko St in east Bushwick, a mixed commercial and rowhouse area (from knowledge of the area)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick: tier 2.5."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Living space is in the basement",
+    "Near the $4,100 cap"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": "img/fb-bushwick-central-ave-2br-duplex-1.jpg"
+  },
+  {
+   "id": "fb-bushwick-dekalb-ave-1br-sublet",
+   "url": "https://www.facebook.com/commerce/listing/1393262019497065/",
+   "source": {
+    "type": "facebook",
+    "name": "New York City Housing, Rooms, Apartments, Sublets",
+    "group_url": "https://www.facebook.com/groups/nycroom"
+   },
+   "title": "Bushwick furnished 1BR by the DeKalb Ave L, sublet",
+   "neighborhood": "Bushwick",
+   "rent": 2950,
+   "rent_kind": "base",
+   "net_effective": null,
+   "concession": "Utilities not included",
+   "beds": "1 bed",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Jan 1, 2027; end date flexible",
+   "listed_on": "12/31/2026",
+   "images": [
+    "img/fb-bushwick-dekalb-ave-1br-sublet-1.jpg",
+    "img/fb-bushwick-dekalb-ave-1br-sublet-2.jpg",
+    "img/fb-bushwick-dekalb-ave-1br-sublet-3.jpg",
+    "img/fb-bushwick-dekalb-ave-1br-sublet-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Real photos: bright furnished living room with a big window, a decent bedroom opening onto a terrace that runs the length of the unit; laminate floors, plain newer finishes."
+    },
+    "price": {
+     "score": 4,
+     "confidence": "high",
+     "reason": "$2,950 asking rent."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "low",
+     "reason": "One block from the DeKalb Ave L near Knickerbocker Ave; busy Bushwick streets with shops (from knowledge of the area)."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick: tier 2.5."
+    }
+   },
+   "flags": [
+    "Sublet, furnished",
+    "End date flexible; no lease takeover offered",
+    "Poster says landlord would relist at $3,250"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": "img/fb-bushwick-dekalb-ave-1br-sublet-1.jpg"
+  },
+  {
+   "id": "fb-1027-putnam-ave-2br",
+   "url": "https://www.facebook.com/commerce/listing/1512239884220093/",
+   "source": {
+    "type": "facebook",
+    "name": "New York City Housing, Rooms, Apartments, Sublets",
+    "group_url": "https://www.facebook.com/groups/nycroom"
+   },
+   "title": "1027 Putnam Ave 2BR, lease takeover",
+   "neighborhood": "Bushwick",
+   "rent": 3200,
+   "rent_kind": "total",
+   "net_effective": null,
+   "concession": "All inclusive except electricity and wifi",
+   "beds": "2 beds",
+   "sqft": null,
+   "sqft_is_guess": false,
+   "available": "Now; lease ends Aug 2027 with possible renewal",
+   "listed_on": "12/30/2026",
+   "images": [
+    "img/fb-1027-putnam-ave-2br-1.jpg",
+    "img/fb-1027-putnam-ave-2br-2.jpg",
+    "img/fb-1027-putnam-ave-2br-3.jpg",
+    "img/fb-1027-putnam-ave-2br-4.jpg"
+   ],
+   "scores": {
+    "vibe": {
+     "score": 3,
+     "confidence": "med",
+     "reason": "Real photos: gut-renovated rowhouse floor with wood floors, tall windows looking onto street trees, a bay window and a small second room; modern finishes, no original detail."
+    },
+    "price": {
+     "score": 3.5,
+     "confidence": "high",
+     "reason": "$3,200 a month, mostly all inclusive."
+    },
+    "block": {
+     "score": 2.5,
+     "confidence": "med",
+     "reason": "Putnam Ave by Broadway on the Bushwick and Bed-Stuy border: rowhouses, street trees and a community garden, a short walk from the elevated J."
+    },
+    "neighborhood": {
+     "score": 2.5,
+     "confidence": "high",
+     "reason": "Bushwick border with Bed-Stuy: tier 2.5."
+    }
+   },
+   "flags": [
+    "Lease takeover",
+    "Landlord approval needed",
+    "Second bedroom is small, possibly a bonus room"
+   ],
+   "first_seen": "2027-01-01T02:16:00Z",
+   "image": "img/fb-1027-putnam-ave-2br-1.jpg"
   }
  ]
 }
